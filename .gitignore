@@ -223,3 +223,7 @@ data/raw/*
 
 data/processed/*
 !data/processed/.gitkeep
+__pycache__/
+*.pyc
+models/*.pkl
+models/*.joblib
