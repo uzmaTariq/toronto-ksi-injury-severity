@@ -1,0 +1,4 @@
+population,unit,rows,collisions,severe_count,nonsevere_count,severe_prevalence,nonsevere_prevalence,majority_class_accuracy,pr_auc_prevalence_baseline,single_person_collisions,multi_person_collisions,median_persons_per_collision,mean_persons_per_collision,maximum_persons_per_collision
+A — Known injury,persons,9666,6575,7113,2553,0.7358783364369956,0.26412166356300437,0.7358783364369956,0.7358783364369956,4824,1751,1.0,1.4701140684410647,17
+B — Multi-person only,persons,4842,1751,2289,2553,0.47273853779429986,0.5272614622057001,0.5272614622057001,0.47273853779429986,0,1751,2.0,2.76527698458024,17
+C — Blank as non-severe,persons,16159,6575,7113,9046,0.44018813045361715,0.5598118695463828,0.5598118695463828,0.44018813045361715,538,6037,2.0,2.457642585551331,18

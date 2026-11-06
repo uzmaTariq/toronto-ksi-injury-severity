@@ -1,0 +1,64 @@
+predictor,level,unit,applicable_population,applicable_n,persons,collisions,severe_count,severe_proportion,sparse_rows,sparse_collisions,sparse_level,prediction_stage_status
+per_inv,1,persons,All known-injury persons,9666,491,454,461,0.9389002036659878,False,False,False,Sensitivity-only pending D-024
+per_inv,2,persons,All known-injury persons,9666,3758,3374,3440,0.9153805215540181,False,False,False,Sensitivity-only pending D-024
+per_inv,3,persons,All known-injury persons,9666,2094,1486,1615,0.771251193887297,False,False,False,Sensitivity-only pending D-024
+per_inv,4,persons,All known-injury persons,9666,1333,640,757,0.5678919729932483,False,False,False,Sensitivity-only pending D-024
+per_inv,5,persons,All known-injury persons,9666,693,284,356,0.5137085137085137,False,False,False,Sensitivity-only pending D-024
+per_inv,6,persons,All known-injury persons,9666,578,183,247,0.4273356401384083,False,False,False,Sensitivity-only pending D-024
+per_inv,7,persons,All known-injury persons,9666,264,74,106,0.4015151515151515,False,False,False,Sensitivity-only pending D-024
+per_inv,8,persons,All known-injury persons,9666,185,35,53,0.2864864864864865,False,False,False,Sensitivity-only pending D-024
+per_inv,9,persons,All known-injury persons,9666,111,19,33,0.2972972972972973,False,True,True,Sensitivity-only pending D-024
+per_inv,10,persons,All known-injury persons,9666,52,9,15,0.28846153846153844,False,True,True,Sensitivity-only pending D-024
+per_inv,11,persons,All known-injury persons,9666,25,5,7,0.28,True,True,True,Sensitivity-only pending D-024
+per_inv,12,persons,All known-injury persons,9666,23,3,7,0.30434782608695654,True,True,True,Sensitivity-only pending D-024
+per_inv,13,persons,All known-injury persons,9666,19,3,6,0.3157894736842105,True,True,True,Sensitivity-only pending D-024
+per_inv,14,persons,All known-injury persons,9666,13,2,3,0.23076923076923078,True,True,True,Sensitivity-only pending D-024
+per_inv,15,persons,All known-injury persons,9666,5,1,1,0.2,True,True,True,Sensitivity-only pending D-024
+per_inv,16,persons,All known-injury persons,9666,11,1,4,0.36363636363636365,True,True,True,Sensitivity-only pending D-024
+per_inv,18,persons,All known-injury persons,9666,11,2,2,0.18181818181818182,True,True,True,Sensitivity-only pending D-024
+safequip,Air Bag Deployed,persons,All known-injury persons,9666,231,147,139,0.6017316017316018,False,False,False,Sensitivity-only pending D-024
+safequip,Booster Seat Used,persons,All known-injury persons,9666,2,2,2,1.0,True,True,True,Sensitivity-only pending D-024
+safequip,Child Safety Seat Used Correctly,persons,All known-injury persons,9666,34,28,14,0.4117647058823529,False,True,True,Sensitivity-only pending D-024
+safequip,Child Safety Seat Used Incorrectly,persons,All known-injury persons,9666,3,3,2,0.6666666666666666,True,True,True,Sensitivity-only pending D-024
+safequip,Equipment Not Used But Available,persons,All known-injury persons,9666,299,253,239,0.7993311036789298,False,False,False,Sensitivity-only pending D-024
+safequip,Helmet,persons,All known-injury persons,9666,915,863,874,0.9551912568306011,False,False,False,Sensitivity-only pending D-024
+safequip,Lap Belt Only,persons,All known-injury persons,9666,64,42,31,0.484375,False,False,False,Sensitivity-only pending D-024
+safequip,Lap Belt Only of Combined Assembly,persons,All known-injury persons,9666,30,19,15,0.5,False,True,True,Sensitivity-only pending D-024
+safequip,Lap and Shoulder Belt,persons,All known-injury persons,9666,3080,1676,1569,0.5094155844155844,False,False,False,Sensitivity-only pending D-024
+safequip,Missing,persons,All known-injury persons,9666,674,482,527,0.7818991097922848,False,False,False,Sensitivity-only pending D-024
+safequip,No Equipment Available,persons,All known-injury persons,9666,1116,1031,1020,0.9139784946236559,False,False,False,Sensitivity-only pending D-024
+safequip,Other Safety Equipment Used,persons,All known-injury persons,9666,2138,1759,1788,0.8362956033676333,False,False,False,Sensitivity-only pending D-024
+safequip,Use Unknown,persons,All known-injury persons,9666,1080,887,893,0.8268518518518518,False,False,False,Sensitivity-only pending D-024
+failtorem,False,persons,All known-injury persons,9666,9034,6075,6592,0.7296878459154306,False,False,False,Under review pending D-024
+failtorem,True,persons,All known-injury persons,9666,632,500,521,0.8243670886075949,False,False,False,Under review pending D-024
+drivact,Disobeyed traffic control,persons,Drivers only,3175,231,230,128,0.5541125541125541,False,False,False,Under review pending D-024
+drivact,Driving properly,persons,Drivers only,3175,1339,1178,602,0.44958924570575054,False,False,False,Under review pending D-024
+drivact,Exceeding speed limit,persons,Drivers only,3175,113,113,74,0.6548672566371682,False,False,False,Under review pending D-024
+drivact,Failed to yield right-of-way,persons,Drivers only,3175,234,233,118,0.5042735042735043,False,False,False,Under review pending D-024
+drivact,Following too closely,persons,Drivers only,3175,91,90,56,0.6153846153846154,False,False,False,Under review pending D-024
+drivact,Improper lane change,persons,Drivers only,3175,34,34,21,0.6176470588235294,False,False,False,Under review pending D-024
+drivact,Improper passing,persons,Drivers only,3175,20,20,10,0.5,True,True,True,Under review pending D-024
+drivact,Improper turn,persons,Drivers only,3175,173,172,85,0.4913294797687861,False,False,False,Under review pending D-024
+drivact,Lost control,persons,Drivers only,3175,666,665,511,0.7672672672672672,False,False,False,Under review pending D-024
+drivact,Missing,persons,Drivers only,3175,46,39,34,0.7391304347826086,False,False,False,Under review pending D-024
+drivact,Other,persons,Drivers only,3175,123,118,88,0.7154471544715447,False,False,False,Under review pending D-024
+drivact,Speed too fast for conditions,persons,Drivers only,3175,99,99,71,0.7171717171717171,False,False,False,Under review pending D-024
+drivact,Speed too slow,persons,Drivers only,3175,1,1,1,1.0,True,True,True,Under review pending D-024
+drivact,Wrong way on one-way road,persons,Drivers only,3175,5,5,4,0.8,True,True,True,Under review pending D-024
+drivcond,Ability Impaired - Alcohol,persons,Drivers only,3175,81,81,60,0.7407407407407407,False,False,False,Under review pending D-024
+drivcond,Ability Impaired - Alcohol Over .08,persons,Drivers only,3175,67,67,35,0.5223880597014925,False,False,False,Under review pending D-024
+drivcond,Ability Impaired - Drugs,persons,Drivers only,3175,14,14,9,0.6428571428571429,True,True,True,Under review pending D-024
+drivcond,Fatigue/Fell Asleep,persons,Drivers only,3175,37,37,25,0.6756756756756757,False,False,False,Under review pending D-024
+drivcond,Had Been Drinking,persons,Drivers only,3175,85,85,63,0.7411764705882353,False,False,False,Under review pending D-024
+drivcond,Inattentive,persons,Drivers only,3175,441,436,233,0.528344671201814,False,False,False,Under review pending D-024
+drivcond,Medical or Physical Disability,persons,Drivers only,3175,170,170,156,0.9176470588235294,False,False,False,Under review pending D-024
+drivcond,Missing,persons,Drivers only,3175,42,36,31,0.7380952380952381,False,False,False,Under review pending D-024
+drivcond,Normal,persons,Drivers only,3175,1833,1434,875,0.4773595199127114,False,False,False,Under review pending D-024
+drivcond,Other Condition,persons,Drivers only,3175,26,26,20,0.7692307692307693,True,True,True,Under review pending D-024
+drivcond,Unknown,persons,Drivers only,3175,379,369,296,0.7810026385224275,False,False,False,Under review pending D-024
+aggressive,False,persons,All known-injury persons,9666,5235,3809,4079,0.779178605539637,False,False,False,Under review pending D-024
+aggressive,True,persons,All known-injury persons,9666,4431,2766,3034,0.68472128187768,False,False,False,Under review pending D-024
+distracted,False,persons,All known-injury persons,9666,6582,4418,4816,0.7316924946824673,False,False,False,Under review pending D-024
+distracted,True,persons,All known-injury persons,9666,3084,2157,2297,0.7448119325551232,False,False,False,Under review pending D-024
+red_light,False,persons,All known-injury persons,9666,8747,6161,6623,0.7571738881902367,False,False,False,Under review pending D-024
+red_light,True,persons,All known-injury persons,9666,919,414,490,0.5331882480957563,False,False,False,Under review pending D-024

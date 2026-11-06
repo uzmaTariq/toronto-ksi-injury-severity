@@ -1,0 +1,5 @@
+evidence_source,status,finding,decision_implication
+Official Toronto KSI documentation,Pending authoritative confirmation,"Current project evidence does not establish whether a blank injury value means no injury, unknown, not applicable, or not recorded.",Do not treat Population C as the final primary population.
+Available data dictionary or metadata,Under review,A documented definition specifically covering blank injury values is required.,Population A and Population C remain under review.
+Supervisor guidance,Pending,Formal guidance has not yet been recorded in Phase 3.,Do not freeze downstream modelling decisions.
+City data steward clarification,Not yet available,No authoritative clarification has been recorded.,Apply the pre-agreed default rule if unresolved by 2026-11-05.

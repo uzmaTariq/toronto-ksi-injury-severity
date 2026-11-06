@@ -1,0 +1,7 @@
+population,unit,age_99_handling,analysis_rows,analysis_collisions,age_auc,interpretation
+A — Known injury,persons,Retained,9548,6528,0.578577055058493,Diagnostic single-variable association only; not a feature-selection criterion.
+A — Known injury,persons,Excluded,9547,6527,0.5785172448193586,Diagnostic single-variable association only; not a feature-selection criterion.
+B — Multi-person only,persons,Retained,4767,1747,0.5355423585199636,Diagnostic single-variable association only; not a feature-selection criterion.
+B — Multi-person only,persons,Excluded,4767,1747,0.5355423585199636,Diagnostic single-variable association only; not a feature-selection criterion.
+C — Blank as non-severe,persons,Retained,15631,6557,0.5386825588965899,Diagnostic single-variable association only; not a feature-selection criterion.
+C — Blank as non-severe,persons,Excluded,15630,6557,0.5386170866511877,Diagnostic single-variable association only; not a feature-selection criterion.

@@ -1,0 +1,4 @@
+child_area,parent_area,child_levels,child_levels_with_one_parent,child_levels_with_multiple_parents,perfect_nesting,unit
+neighbourhood,wardname,159,104,55,False,persons
+neighbourhood,division,159,118,41,False,persons
+wardname,division,26,8,18,False,persons

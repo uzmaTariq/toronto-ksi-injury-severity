@@ -1,0 +1,203 @@
+area,collisions,persons,severe_persons,area_type,unit,share_persons_severe,meets_30_collision_rule,interpretation
+Agincourt North,70,109,77,neighbourhood,collisions,0.7064220183486238,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Agincourt South-Malvern West,58,79,63,neighbourhood,collisions,0.7974683544303798,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Alderwood,28,59,34,neighbourhood,collisions,0.576271186440678,False,Fewer than 30 collisions; do not interpret.
+Annex,84,106,89,neighbourhood,collisions,0.839622641509434,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Avondale,14,15,14,neighbourhood,collisions,0.9333333333333333,False,Fewer than 30 collisions; do not interpret.
+Banbury-Don Mills,62,118,65,neighbourhood,collisions,0.5508474576271186,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Bathurst Manor,41,66,46,neighbourhood,collisions,0.696969696969697,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Bay-Cloverhill,29,35,30,neighbourhood,collisions,0.8571428571428571,False,Fewer than 30 collisions; do not interpret.
+Bayview Village,37,66,47,neighbourhood,collisions,0.7121212121212122,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Bayview Woods-Steeles,20,28,22,neighbourhood,collisions,0.7857142857142857,False,Fewer than 30 collisions; do not interpret.
+Bedford Park-Nortown,51,66,51,neighbourhood,collisions,0.7727272727272727,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Beechborough-Greenbrook,23,35,24,neighbourhood,collisions,0.6857142857142857,False,Fewer than 30 collisions; do not interpret.
+Bendale South,34,50,41,neighbourhood,collisions,0.82,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Bendale-Glen Andrew,42,79,51,neighbourhood,collisions,0.6455696202531646,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Birchcliffe-Cliffside,55,69,60,neighbourhood,collisions,0.8695652173913043,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Black Creek,30,38,32,neighbourhood,collisions,0.8421052631578947,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Blake-Jones,19,22,20,neighbourhood,collisions,0.9090909090909091,False,Fewer than 30 collisions; do not interpret.
+Briar Hill-Belgravia,25,31,25,neighbourhood,collisions,0.8064516129032258,False,Fewer than 30 collisions; do not interpret.
+Bridle Path-Sunnybrook-York Mills,19,29,20,neighbourhood,collisions,0.6896551724137931,False,Fewer than 30 collisions; do not interpret.
+Broadview North,30,38,31,neighbourhood,collisions,0.8157894736842105,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Brookhaven-Amesbury,51,72,54,neighbourhood,collisions,0.75,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Cabbagetown-South St.James Town,45,57,50,neighbourhood,collisions,0.8771929824561403,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Caledonia-Fairbank,30,43,33,neighbourhood,collisions,0.7674418604651163,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Casa Loma,32,42,34,neighbourhood,collisions,0.8095238095238095,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Centennial Scarborough,31,49,33,neighbourhood,collisions,0.673469387755102,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Church-Wellesley,23,31,27,neighbourhood,collisions,0.8709677419354839,False,Fewer than 30 collisions; do not interpret.
+Clairlea-Birchmount,97,147,105,neighbourhood,collisions,0.7142857142857143,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Clanton Park,48,77,58,neighbourhood,collisions,0.7532467532467533,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Cliffcrest,35,44,36,neighbourhood,collisions,0.8181818181818182,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Corso Italia-Davenport,41,54,43,neighbourhood,collisions,0.7962962962962963,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Danforth,9,12,10,neighbourhood,collisions,0.8333333333333334,False,Fewer than 30 collisions; do not interpret.
+Danforth East York,22,30,22,neighbourhood,collisions,0.7333333333333333,False,Fewer than 30 collisions; do not interpret.
+Don Valley Village,49,78,54,neighbourhood,collisions,0.6923076923076923,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Dorset Park,58,93,64,neighbourhood,collisions,0.6881720430107527,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Dovercourt Village,30,41,31,neighbourhood,collisions,0.7560975609756098,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Downsview,62,106,71,neighbourhood,collisions,0.6698113207547169,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Downtown Yonge East,76,104,81,neighbourhood,collisions,0.7788461538461539,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Dufferin Grove,43,53,43,neighbourhood,collisions,0.8113207547169812,True,Eligible for descriptive interpretation; KSI collision concentration only.
+East End-Danforth,40,60,44,neighbourhood,collisions,0.7333333333333333,True,Eligible for descriptive interpretation; KSI collision concentration only.
+East L'Amoreaux,37,61,42,neighbourhood,collisions,0.6885245901639344,True,Eligible for descriptive interpretation; KSI collision concentration only.
+East Willowdale,24,41,26,neighbourhood,collisions,0.6341463414634146,False,Fewer than 30 collisions; do not interpret.
+Edenbridge-Humber Valley,36,56,38,neighbourhood,collisions,0.6785714285714286,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Eglinton East,43,82,47,neighbourhood,collisions,0.573170731707317,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Elms-Old Rexdale,10,19,12,neighbourhood,collisions,0.631578947368421,False,Fewer than 30 collisions; do not interpret.
+Englemount-Lawrence,22,33,23,neighbourhood,collisions,0.696969696969697,False,Fewer than 30 collisions; do not interpret.
+Eringate-Centennial-West Deane,39,53,42,neighbourhood,collisions,0.7924528301886793,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Etobicoke City Centre,81,107,88,neighbourhood,collisions,0.822429906542056,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Etobicoke West Mall,18,30,20,neighbourhood,collisions,0.6666666666666666,False,Fewer than 30 collisions; do not interpret.
+Fenside-Parkwoods,14,15,14,neighbourhood,collisions,0.9333333333333333,False,Fewer than 30 collisions; do not interpret.
+Flemingdon Park,37,60,44,neighbourhood,collisions,0.7333333333333333,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Forest Hill North,21,29,21,neighbourhood,collisions,0.7241379310344828,False,Fewer than 30 collisions; do not interpret.
+Forest Hill South,21,29,22,neighbourhood,collisions,0.7586206896551724,False,Fewer than 30 collisions; do not interpret.
+Fort York-Liberty Village,43,71,47,neighbourhood,collisions,0.6619718309859155,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Glenfield-Jane Heights,58,93,68,neighbourhood,collisions,0.7311827956989247,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Golfdale-Cedarbrae-Woburn,54,98,65,neighbourhood,collisions,0.6632653061224489,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Greenwood-Coxwell,33,42,33,neighbourhood,collisions,0.7857142857142857,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Guildwood,12,17,12,neighbourhood,collisions,0.7058823529411765,False,Fewer than 30 collisions; do not interpret.
+Harbourfront-CityPlace,67,118,72,neighbourhood,collisions,0.6101694915254238,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Henry Farm,26,35,26,neighbourhood,collisions,0.7428571428571429,False,Fewer than 30 collisions; do not interpret.
+High Park North,21,21,21,neighbourhood,collisions,1.0,False,Fewer than 30 collisions; do not interpret.
+High Park-Swansea,63,90,69,neighbourhood,collisions,0.7666666666666667,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Highland Creek,14,20,14,neighbourhood,collisions,0.7,False,Fewer than 30 collisions; do not interpret.
+Hillcrest Village,26,43,27,neighbourhood,collisions,0.627906976744186,False,Fewer than 30 collisions; do not interpret.
+Humber Bay Shores,22,39,25,neighbourhood,collisions,0.6410256410256411,False,Fewer than 30 collisions; do not interpret.
+Humber Heights-Westmount,24,39,27,neighbourhood,collisions,0.6923076923076923,False,Fewer than 30 collisions; do not interpret.
+Humber Summit,47,69,50,neighbourhood,collisions,0.7246376811594203,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Humbermede,38,62,41,neighbourhood,collisions,0.6612903225806451,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Humewood-Cedarvale,17,31,19,neighbourhood,collisions,0.6129032258064516,False,Fewer than 30 collisions; do not interpret.
+Ionview,14,18,14,neighbourhood,collisions,0.7777777777777778,False,Fewer than 30 collisions; do not interpret.
+Islington,38,59,41,neighbourhood,collisions,0.6949152542372882,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Junction Area,52,76,55,neighbourhood,collisions,0.7236842105263158,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Junction-Wallace Emerson,54,73,57,neighbourhood,collisions,0.7808219178082192,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Keelesdale-Eglinton West,54,71,55,neighbourhood,collisions,0.7746478873239436,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Kennedy Park,65,104,74,neighbourhood,collisions,0.7115384615384616,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Kensington-Chinatown,101,118,103,neighbourhood,collisions,0.8728813559322034,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Kingsview Village-The Westway,34,54,37,neighbourhood,collisions,0.6851851851851852,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Kingsway South,17,23,20,neighbourhood,collisions,0.8695652173913043,False,Fewer than 30 collisions; do not interpret.
+L'Amoreaux West,35,50,40,neighbourhood,collisions,0.8,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Lambton Baby Point,5,8,5,neighbourhood,collisions,0.625,False,Fewer than 30 collisions; do not interpret.
+Lansing-Westgate,35,46,37,neighbourhood,collisions,0.8043478260869565,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Lawrence Park North,10,13,10,neighbourhood,collisions,0.7692307692307693,False,Fewer than 30 collisions; do not interpret.
+Lawrence Park South,26,34,26,neighbourhood,collisions,0.7647058823529411,False,Fewer than 30 collisions; do not interpret.
+Leaside-Bennington,35,45,36,neighbourhood,collisions,0.8,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Little Portugal,46,51,48,neighbourhood,collisions,0.9411764705882353,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Long Branch,20,24,20,neighbourhood,collisions,0.8333333333333334,False,Fewer than 30 collisions; do not interpret.
+Malvern East,52,82,64,neighbourhood,collisions,0.7804878048780488,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Malvern West,36,50,38,neighbourhood,collisions,0.76,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Maple Leaf,6,8,7,neighbourhood,collisions,0.875,False,Fewer than 30 collisions; do not interpret.
+Markland Wood,18,24,21,neighbourhood,collisions,0.875,False,Fewer than 30 collisions; do not interpret.
+Milliken,84,130,90,neighbourhood,collisions,0.6923076923076923,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Mimico-Queensway,74,123,80,neighbourhood,collisions,0.6504065040650406,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Missing,37,66,44,neighbourhood,collisions,0.6666666666666666,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Morningside,25,36,26,neighbourhood,collisions,0.7222222222222222,False,Fewer than 30 collisions; do not interpret.
+Morningside Heights,80,139,88,neighbourhood,collisions,0.6330935251798561,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Moss Park,103,133,112,neighbourhood,collisions,0.8421052631578947,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Mount Dennis,27,37,28,neighbourhood,collisions,0.7567567567567568,False,Fewer than 30 collisions; do not interpret.
+Mount Olive-Silverstone-Jamestown,53,87,57,neighbourhood,collisions,0.6551724137931034,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Mount Pleasant East,31,40,32,neighbourhood,collisions,0.8,True,Eligible for descriptive interpretation; KSI collision concentration only.
+New Toronto,32,40,34,neighbourhood,collisions,0.85,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Newtonbrook East,48,76,51,neighbourhood,collisions,0.6710526315789473,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Newtonbrook West,48,66,53,neighbourhood,collisions,0.803030303030303,True,Eligible for descriptive interpretation; KSI collision concentration only.
+North Riverdale,40,48,41,neighbourhood,collisions,0.8541666666666666,True,Eligible for descriptive interpretation; KSI collision concentration only.
+North St.James Town,11,13,11,neighbourhood,collisions,0.8461538461538461,False,Fewer than 30 collisions; do not interpret.
+North Toronto,10,11,11,neighbourhood,collisions,1.0,False,Fewer than 30 collisions; do not interpret.
+O'Connor-Parkview,22,31,24,neighbourhood,collisions,0.7741935483870968,False,Fewer than 30 collisions; do not interpret.
+Oakdale-Beverley Heights,56,80,58,neighbourhood,collisions,0.725,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Oakridge,24,45,27,neighbourhood,collisions,0.6,False,Fewer than 30 collisions; do not interpret.
+Oakwood Village,45,58,45,neighbourhood,collisions,0.7758620689655172,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Old East York,50,82,60,neighbourhood,collisions,0.7317073170731707,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Palmerston-Little Italy,34,45,35,neighbourhood,collisions,0.7777777777777778,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Parkwoods-O'Connor Hills,14,16,14,neighbourhood,collisions,0.875,False,Fewer than 30 collisions; do not interpret.
+Pelmo Park-Humberlea,31,58,36,neighbourhood,collisions,0.6206896551724138,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Playter Estates-Danforth,9,10,9,neighbourhood,collisions,0.9,False,Fewer than 30 collisions; do not interpret.
+Pleasant View,12,23,12,neighbourhood,collisions,0.5217391304347826,False,Fewer than 30 collisions; do not interpret.
+Princess-Rosethorn,20,29,21,neighbourhood,collisions,0.7241379310344828,False,Fewer than 30 collisions; do not interpret.
+Regent Park,26,32,27,neighbourhood,collisions,0.84375,False,Fewer than 30 collisions; do not interpret.
+Rexdale-Kipling,27,51,33,neighbourhood,collisions,0.6470588235294118,False,Fewer than 30 collisions; do not interpret.
+Rockcliffe-Smythe,63,96,73,neighbourhood,collisions,0.7604166666666666,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Roncesvalles,34,41,34,neighbourhood,collisions,0.8292682926829268,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Rosedale-Moore Park,42,65,50,neighbourhood,collisions,0.7692307692307693,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Runnymede-Bloor West Village,21,25,24,neighbourhood,collisions,0.96,False,Fewer than 30 collisions; do not interpret.
+Rustic,12,16,12,neighbourhood,collisions,0.75,False,Fewer than 30 collisions; do not interpret.
+Scarborough Village,26,49,28,neighbourhood,collisions,0.5714285714285714,False,Fewer than 30 collisions; do not interpret.
+South Eglinton-Davisville,29,37,30,neighbourhood,collisions,0.8108108108108109,False,Fewer than 30 collisions; do not interpret.
+South Parkdale,104,147,109,neighbourhood,collisions,0.7414965986394558,True,Eligible for descriptive interpretation; KSI collision concentration only.
+South Riverdale,127,163,133,neighbourhood,collisions,0.8159509202453987,True,Eligible for descriptive interpretation; KSI collision concentration only.
+St Lawrence-East Bayfront-The Islands,102,173,113,neighbourhood,collisions,0.653179190751445,True,Eligible for descriptive interpretation; KSI collision concentration only.
+St.Andrew-Windfields,28,47,30,neighbourhood,collisions,0.6382978723404256,False,Fewer than 30 collisions; do not interpret.
+Steeles,60,99,73,neighbourhood,collisions,0.7373737373737373,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Stonegate-Queensway,53,73,58,neighbourhood,collisions,0.7945205479452054,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Tam O'Shanter-Sullivan,77,116,83,neighbourhood,collisions,0.7155172413793104,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Taylor-Massey,14,16,16,neighbourhood,collisions,1.0,False,Fewer than 30 collisions; do not interpret.
+The Beaches,43,50,43,neighbourhood,collisions,0.86,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Thistletown-Beaumond Heights,32,48,34,neighbourhood,collisions,0.7083333333333334,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Thorncliffe Park,24,30,24,neighbourhood,collisions,0.8,False,Fewer than 30 collisions; do not interpret.
+Trinity-Bellwoods,53,67,57,neighbourhood,collisions,0.8507462686567164,True,Eligible for descriptive interpretation; KSI collision concentration only.
+University,42,46,43,neighbourhood,collisions,0.9347826086956522,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Victoria Village,39,74,43,neighbourhood,collisions,0.581081081081081,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Wellington Place,81,96,83,neighbourhood,collisions,0.8645833333333334,True,Eligible for descriptive interpretation; KSI collision concentration only.
+West Hill,62,83,68,neighbourhood,collisions,0.8192771084337349,True,Eligible for descriptive interpretation; KSI collision concentration only.
+West Humber-Clairville,198,331,214,neighbourhood,collisions,0.6465256797583081,True,Eligible for descriptive interpretation; KSI collision concentration only.
+West Queen West,38,47,38,neighbourhood,collisions,0.8085106382978723,True,Eligible for descriptive interpretation; KSI collision concentration only.
+West Rouge,30,36,30,neighbourhood,collisions,0.8333333333333334,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Westminster-Branson,18,36,19,neighbourhood,collisions,0.5277777777777778,False,Fewer than 30 collisions; do not interpret.
+Weston,39,52,42,neighbourhood,collisions,0.8076923076923077,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Weston-Pelham Park,35,46,39,neighbourhood,collisions,0.8478260869565217,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Wexford/Maryvale,111,183,129,neighbourhood,collisions,0.7049180327868853,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Willowdale West,24,33,25,neighbourhood,collisions,0.7575757575757576,False,Fewer than 30 collisions; do not interpret.
+Willowridge-Martingrove-Richview,34,52,36,neighbourhood,collisions,0.6923076923076923,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Woburn North,71,124,79,neighbourhood,collisions,0.6370967741935484,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Woodbine Corridor,32,40,33,neighbourhood,collisions,0.825,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Woodbine-Lumsden,15,20,15,neighbourhood,collisions,0.75,False,Fewer than 30 collisions; do not interpret.
+Wychwood,45,53,46,neighbourhood,collisions,0.8679245283018868,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Yonge-Bay Corridor,125,182,135,neighbourhood,collisions,0.7417582417582418,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Yonge-Doris,25,44,29,neighbourhood,collisions,0.6590909090909091,False,Fewer than 30 collisions; do not interpret.
+Yonge-Eglinton,26,34,27,neighbourhood,collisions,0.7941176470588235,False,Fewer than 30 collisions; do not interpret.
+Yonge-St.Clair,20,29,21,neighbourhood,collisions,0.7241379310344828,False,Fewer than 30 collisions; do not interpret.
+York University Heights,84,134,88,neighbourhood,collisions,0.6567164179104478,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Yorkdale-Glen Park,50,63,50,neighbourhood,collisions,0.7936507936507936,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Beaches-East York (19),196,256,206,wardname,collisions,0.8046875,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Davenport (9),311,403,329,wardname,collisions,0.8163771712158809,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Don Valley East (16),158,274,172,wardname,collisions,0.6277372262773723,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Don Valley North (17),170,273,188,wardname,collisions,0.6886446886446886,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Don Valley West (15),156,212,162,wardname,collisions,0.7641509433962265,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Eglinton-Lawrence (8),198,263,199,wardname,collisions,0.7566539923954373,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Etobicoke Centre (2),244,377,267,wardname,collisions,0.7082228116710876,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Etobicoke North (1),329,547,360,wardname,collisions,0.6581352833638026,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Etobicoke-Lakeshore (3),337,503,367,wardname,collisions,0.7296222664015904,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Humber River-Black Creek (7),233,350,251,wardname,collisions,0.7171428571428572,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Missing,29,44,30,wardname,collisions,0.6818181818181818,False,Fewer than 30 collisions; do not interpret.
+Parkdale-High Park (4),268,363,282,wardname,collisions,0.7768595041322314,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Scarborough Centre (21),282,461,325,wardname,collisions,0.7049891540130152,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Scarborough North (23),254,387,278,wardname,collisions,0.7183462532299741,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Scarborough Southwest (20),306,472,333,wardname,collisions,0.7055084745762712,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Scarborough-Agincourt (22),250,384,282,wardname,collisions,0.734375,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Scarborough-Guildwood (24),205,343,231,wardname,collisions,0.673469387755102,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Scarborough-Rouge Park (25),201,309,224,wardname,collisions,0.7249190938511327,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Spadina-Fort York (10),444,652,472,wardname,collisions,0.7239263803680982,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Toronto Centre (13),320,409,343,wardname,collisions,0.8386308068459658,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Toronto-Danforth (14),316,416,335,wardname,collisions,0.8052884615384616,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Toronto-St. Paul's (12),218,294,228,wardname,collisions,0.7755102040816326,True,Eligible for descriptive interpretation; KSI collision concentration only.
+University-Rosedale (11),360,467,383,wardname,collisions,0.8201284796573876,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Willowdale (18),200,294,215,wardname,collisions,0.7312925170068028,True,Eligible for descriptive interpretation; KSI collision concentration only.
+York Centre (6),288,477,324,wardname,collisions,0.6792452830188679,True,Eligible for descriptive interpretation; KSI collision concentration only.
+York South-Weston (5),302,436,327,wardname,collisions,0.75,True,Eligible for descriptive interpretation; KSI collision concentration only.
+11 Division,320,424,344,division,collisions,0.8113207547169812,True,Eligible for descriptive interpretation; KSI collision concentration only.
+12 Division,296,418,313,division,collisions,0.7488038277511961,True,Eligible for descriptive interpretation; KSI collision concentration only.
+13 Division,309,419,320,division,collisions,0.7637231503579952,True,Eligible for descriptive interpretation; KSI collision concentration only.
+14 Division,481,623,503,division,collisions,0.8073836276083467,True,Eligible for descriptive interpretation; KSI collision concentration only.
+22 Division,498,742,544,division,collisions,0.7331536388140162,True,Eligible for descriptive interpretation; KSI collision concentration only.
+23 Division,415,694,455,division,collisions,0.6556195965417867,True,Eligible for descriptive interpretation; KSI collision concentration only.
+31 Division,363,561,395,division,collisions,0.7040998217468806,True,Eligible for descriptive interpretation; KSI collision concentration only.
+32 Division,459,703,499,division,collisions,0.7098150782361309,True,Eligible for descriptive interpretation; KSI collision concentration only.
+33 Division,299,485,320,division,collisions,0.6597938144329897,True,Eligible for descriptive interpretation; KSI collision concentration only.
+41 Division,478,755,537,division,collisions,0.7112582781456953,True,Eligible for descriptive interpretation; KSI collision concentration only.
+42 Division,628,975,704,division,collisions,0.7220512820512821,True,Eligible for descriptive interpretation; KSI collision concentration only.
+43 Division,394,630,434,division,collisions,0.6888888888888889,True,Eligible for descriptive interpretation; KSI collision concentration only.
+51 Division,363,494,391,division,collisions,0.791497975708502,True,Eligible for descriptive interpretation; KSI collision concentration only.
+52 Division,354,511,377,division,collisions,0.7377690802348337,True,Eligible for descriptive interpretation; KSI collision concentration only.
+53 Division,349,466,368,division,collisions,0.7896995708154506,True,Eligible for descriptive interpretation; KSI collision concentration only.
+55 Division,550,742,590,division,collisions,0.7951482479784366,True,Eligible for descriptive interpretation; KSI collision concentration only.
+Missing,19,24,19,division,collisions,0.7916666666666666,False,Fewer than 30 collisions; do not interpret.

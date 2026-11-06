@@ -1,0 +1,6 @@
+population,unit,collision_composition,persons,collisions,severe_count,nonsevere_count,severe_proportion
+A — Known injury,persons,Multi-person collision,4842,1751,2289,2553,0.47273853779429986
+A — Known injury,persons,Single-person collision,4824,4824,4824,0,1.0
+B — Multi-person only,persons,Multi-person collision,4842,1751,2289,2553,0.47273853779429986
+C — Blank as non-severe,persons,Multi-person collision,15621,6037,6575,9046,0.4209077523846105
+C — Blank as non-severe,persons,Single-person collision,538,538,538,0,1.0

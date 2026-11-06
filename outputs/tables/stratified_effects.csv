@@ -1,0 +1,493 @@
+predictor,road_user,level,unit,stratum_n,persons,collisions,severe_count,severe_proportion,sparse_rows,sparse_collisions,sparse_level
+visible,cyclist,Clear,persons,774,718,713,705,0.9818941504178273,False,False,False
+visible,cyclist,Drifting Snow,persons,774,1,1,1,1.0,True,True,True
+visible,cyclist,Other,persons,774,3,3,3,1.0,True,True,True
+visible,cyclist,Rain,persons,774,50,50,48,0.96,False,False,False
+visible,cyclist,Snow,persons,774,2,2,2,1.0,True,True,True
+visible,driver,"Airborne Matter (Fog, Mist, Smoke, Dust)",persons,3175,9,8,9,1.0,True,True,True
+visible,driver,Clear,persons,3175,2774,1983,1555,0.56056236481615,False,False,False
+visible,driver,Drifting Snow,persons,3175,6,3,2,0.3333333333333333,True,True,True
+visible,driver,Freezing Rain or Hail,persons,3175,13,9,7,0.5384615384615384,True,True,True
+visible,driver,Missing,persons,3175,4,3,2,0.5,True,True,True
+visible,driver,Other,persons,3175,16,16,13,0.8125,True,True,True
+visible,driver,Rain,persons,3175,269,196,163,0.6059479553903345,False,False,False
+visible,driver,Snow,persons,3175,84,69,52,0.6190476190476191,False,False,False
+visible,motorcyclist,"Airborne Matter (Fog, Mist, Smoke, Dust)",persons,752,1,1,1,1.0,True,True,True
+visible,motorcyclist,Clear,persons,752,720,675,687,0.9541666666666667,False,False,False
+visible,motorcyclist,Freezing Rain or Hail,persons,752,1,1,1,1.0,True,True,True
+visible,motorcyclist,Missing,persons,752,2,2,2,1.0,True,True,True
+visible,motorcyclist,Other,persons,752,2,2,2,1.0,True,True,True
+visible,motorcyclist,Rain,persons,752,26,26,25,0.9615384615384616,True,True,True
+visible,passenger,"Airborne Matter (Fog, Mist, Smoke, Dust)",persons,1855,5,4,0,0.0,True,True,True
+visible,passenger,Clear,persons,1855,1615,993,763,0.4724458204334365,False,False,False
+visible,passenger,Drifting Snow,persons,1855,3,2,3,1.0,True,True,True
+visible,passenger,Freezing Rain or Hail,persons,1855,9,3,2,0.2222222222222222,True,True,True
+visible,passenger,Missing,persons,1855,1,1,1,1.0,True,True,True
+visible,passenger,Other,persons,1855,9,7,7,0.7777777777777778,True,True,True
+visible,passenger,Rain,persons,1855,156,98,75,0.4807692307692308,False,False,False
+visible,passenger,Snow,persons,1855,57,37,29,0.5087719298245614,False,False,False
+visible,pedestrian,"Airborne Matter (Fog, Mist, Smoke, Dust)",persons,3110,9,9,9,1.0,True,True,True
+visible,pedestrian,Clear,persons,3110,2540,2363,2409,0.9484251968503937,False,False,False
+visible,pedestrian,Drifting Snow,persons,3110,4,4,4,1.0,True,True,True
+visible,pedestrian,Freezing Rain or Hail,persons,3110,8,8,8,1.0,True,True,True
+visible,pedestrian,Missing,persons,3110,5,5,5,1.0,True,True,True
+visible,pedestrian,Other,persons,3110,18,17,18,1.0,True,True,True
+visible,pedestrian,Rain,persons,3110,472,449,449,0.951271186440678,False,False,False
+visible,pedestrian,Snow,persons,3110,50,46,47,0.94,False,False,False
+visible,pedestrian,Strong Wind,persons,3110,4,4,4,1.0,True,True,True
+light,cyclist,Dark,persons,774,84,84,83,0.9880952380952381,False,False,False
+light,cyclist,Dark with Artificial Lighting,persons,774,110,108,107,0.9727272727272728,False,False,False
+light,cyclist,Dawn,persons,774,2,2,2,1.0,True,True,True
+light,cyclist,Dawn with Artificial Lighting,persons,774,4,4,4,1.0,True,True,True
+light,cyclist,Daylight,persons,774,536,533,525,0.9794776119402985,False,False,False
+light,cyclist,Daylight with Artificial Lighting,persons,774,11,11,11,1.0,True,True,True
+light,cyclist,Dusk,persons,774,15,15,15,1.0,True,True,True
+light,cyclist,Dusk with Artificial Lighting,persons,774,12,12,12,1.0,True,True,True
+light,driver,Dark,persons,3175,651,477,367,0.5637480798771122,False,False,False
+light,driver,Dark with Artificial Lighting,persons,3175,584,446,330,0.565068493150685,False,False,False
+light,driver,Dawn,persons,3175,29,18,15,0.5172413793103449,True,True,True
+light,driver,Dawn with Artificial Lighting,persons,3175,16,12,9,0.5625,True,True,True
+light,driver,Daylight,persons,3175,1830,1284,1042,0.5693989071038251,False,False,False
+light,driver,Daylight with Artificial Lighting,persons,3175,16,14,10,0.625,True,True,True
+light,driver,Dusk,persons,3175,28,22,15,0.5357142857142857,True,True,True
+light,driver,Dusk with Artificial Lighting,persons,3175,20,13,14,0.7,True,True,True
+light,driver,Other,persons,3175,1,1,1,1.0,True,True,True
+light,motorcyclist,Dark,persons,752,97,89,89,0.9175257731958762,False,False,False
+light,motorcyclist,Dark with Artificial Lighting,persons,752,140,119,132,0.9428571428571428,False,False,False
+light,motorcyclist,Dawn,persons,752,3,3,3,1.0,True,True,True
+light,motorcyclist,Dawn with Artificial Lighting,persons,752,3,3,3,1.0,True,True,True
+light,motorcyclist,Daylight,persons,752,479,466,464,0.9686847599164927,False,False,False
+light,motorcyclist,Daylight with Artificial Lighting,persons,752,8,7,7,0.875,True,True,True
+light,motorcyclist,Dusk,persons,752,10,8,9,0.9,True,True,True
+light,motorcyclist,Dusk with Artificial Lighting,persons,752,11,11,10,0.9090909090909091,True,True,True
+light,motorcyclist,Other,persons,752,1,1,1,1.0,True,True,True
+light,passenger,Dark,persons,1855,464,275,240,0.5172413793103449,False,False,False
+light,passenger,Dark with Artificial Lighting,persons,1855,430,250,203,0.4720930232558139,False,False,False
+light,passenger,Dawn,persons,1855,10,8,6,0.6,True,True,True
+light,passenger,Dawn with Artificial Lighting,persons,1855,6,4,2,0.3333333333333333,True,True,True
+light,passenger,Daylight,persons,1855,900,575,407,0.45222222222222225,False,False,False
+light,passenger,Daylight with Artificial Lighting,persons,1855,12,7,5,0.4166666666666667,True,True,True
+light,passenger,Dusk,persons,1855,19,15,10,0.5263157894736842,True,True,True
+light,passenger,Dusk with Artificial Lighting,persons,1855,14,11,7,0.5,True,True,True
+light,pedestrian,Dark,persons,3110,640,598,611,0.9546875,False,False,False
+light,pedestrian,Dark with Artificial Lighting,persons,3110,641,606,616,0.9609984399375975,False,False,False
+light,pedestrian,Dawn,persons,3110,17,17,17,1.0,True,True,True
+light,pedestrian,Dawn with Artificial Lighting,persons,3110,27,25,27,1.0,True,True,True
+light,pedestrian,Daylight,persons,3110,1660,1540,1562,0.9409638554216867,False,False,False
+light,pedestrian,Daylight with Artificial Lighting,persons,3110,28,27,26,0.9285714285714286,True,True,True
+light,pedestrian,Dusk,persons,3110,47,45,45,0.9574468085106383,False,False,False
+light,pedestrian,Dusk with Artificial Lighting,persons,3110,50,47,49,0.98,False,False,False
+rdsfcond,cyclist,Dry,persons,774,697,692,684,0.9813486370157819,False,False,False
+rdsfcond,cyclist,Loose Snow,persons,774,2,2,2,1.0,True,True,True
+rdsfcond,cyclist,Other,persons,774,1,1,1,1.0,True,True,True
+rdsfcond,cyclist,Slush,persons,774,1,1,1,1.0,True,True,True
+rdsfcond,cyclist,Wet,persons,774,73,73,71,0.9726027397260274,False,False,False
+rdsfcond,driver,Dry,persons,3175,2532,1808,1411,0.5572669826224329,False,False,False
+rdsfcond,driver,Ice,persons,3175,22,15,10,0.45454545454545453,True,True,True
+rdsfcond,driver,Loose Sand or Gravel,persons,3175,3,3,2,0.6666666666666666,True,True,True
+rdsfcond,driver,Loose Snow,persons,3175,38,31,24,0.631578947368421,False,False,False
+rdsfcond,driver,Missing,persons,3175,7,5,4,0.5714285714285714,True,True,True
+rdsfcond,driver,Other,persons,3175,26,24,19,0.7307692307692307,True,True,True
+rdsfcond,driver,Packed Snow,persons,3175,14,12,12,0.8571428571428571,True,True,True
+rdsfcond,driver,Slush,persons,3175,22,18,16,0.7272727272727273,True,True,True
+rdsfcond,driver,Wet,persons,3175,511,371,305,0.5968688845401174,False,False,False
+rdsfcond,motorcyclist,Dry,persons,752,702,658,670,0.9544159544159544,False,False,False
+rdsfcond,motorcyclist,Loose Sand or Gravel,persons,752,4,3,3,0.75,True,True,True
+rdsfcond,motorcyclist,Missing,persons,752,2,2,2,1.0,True,True,True
+rdsfcond,motorcyclist,Other,persons,752,3,3,3,1.0,True,True,True
+rdsfcond,motorcyclist,Spilled Liquid,persons,752,1,1,1,1.0,True,True,True
+rdsfcond,motorcyclist,Wet,persons,752,40,40,39,0.975,False,False,False
+rdsfcond,passenger,Dry,persons,1855,1484,916,703,0.47371967654986524,False,False,False
+rdsfcond,passenger,Ice,persons,1855,24,12,11,0.4583333333333333,True,True,True
+rdsfcond,passenger,Loose Snow,persons,1855,32,20,18,0.5625,False,True,True
+rdsfcond,passenger,Missing,persons,1855,1,1,1,1.0,True,True,True
+rdsfcond,passenger,Other,persons,1855,14,11,10,0.7142857142857143,True,True,True
+rdsfcond,passenger,Packed Snow,persons,1855,3,3,0,0.0,True,True,True
+rdsfcond,passenger,Slush,persons,1855,14,9,7,0.5,True,True,True
+rdsfcond,passenger,Wet,persons,1855,283,173,130,0.45936395759717313,False,False,False
+rdsfcond,pedestrian,Dry,persons,3110,2341,2179,2219,0.9478855190089706,False,False,False
+rdsfcond,pedestrian,Ice,persons,3110,7,7,7,1.0,True,True,True
+rdsfcond,pedestrian,Loose Sand or Gravel,persons,3110,1,1,1,1.0,True,True,True
+rdsfcond,pedestrian,Loose Snow,persons,3110,19,17,17,0.8947368421052632,True,True,True
+rdsfcond,pedestrian,Missing,persons,3110,4,4,4,1.0,True,True,True
+rdsfcond,pedestrian,Other,persons,3110,27,26,27,1.0,True,True,True
+rdsfcond,pedestrian,Packed Snow,persons,3110,6,6,6,1.0,True,True,True
+rdsfcond,pedestrian,Slush,persons,3110,15,13,13,0.8666666666666667,True,True,True
+rdsfcond,pedestrian,Wet,persons,3110,690,652,659,0.9550724637681159,False,False,False
+traffictl,cyclist,No Control,persons,774,359,355,354,0.9860724233983287,False,False,False
+traffictl,cyclist,Pedestrian Crossover,persons,774,4,4,4,1.0,True,True,True
+traffictl,cyclist,Stop Sign,persons,774,92,92,91,0.9891304347826086,False,False,False
+traffictl,cyclist,Traffic Controller,persons,774,7,7,7,1.0,True,True,True
+traffictl,cyclist,Traffic Signal,persons,774,312,311,303,0.9711538461538461,False,False,False
+traffictl,driver,Missing,persons,3175,8,7,5,0.625,True,True,True
+traffictl,driver,No Control,persons,3175,1552,1177,959,0.6179123711340206,False,False,False
+traffictl,driver,Pedestrian Crossover,persons,3175,11,10,7,0.6363636363636364,True,True,True
+traffictl,driver,School Guard,persons,3175,1,1,0,0.0,True,True,True
+traffictl,driver,Stop Sign,persons,3175,227,163,130,0.5726872246696035,False,False,False
+traffictl,driver,Traffic Controller,persons,3175,23,16,17,0.7391304347826086,True,True,True
+traffictl,driver,Traffic Signal,persons,3175,1348,909,682,0.5059347181008902,False,False,False
+traffictl,driver,Yield Sign,persons,3175,5,4,3,0.6,True,True,True
+traffictl,motorcyclist,No Control,persons,752,433,404,406,0.9376443418013857,False,False,False
+traffictl,motorcyclist,Pedestrian Crossover,persons,752,3,2,3,1.0,True,True,True
+traffictl,motorcyclist,Stop Sign,persons,752,78,78,78,1.0,False,False,False
+traffictl,motorcyclist,Traffic Controller,persons,752,9,8,9,1.0,True,True,True
+traffictl,motorcyclist,Traffic Signal,persons,752,228,214,221,0.9692982456140351,False,False,False
+traffictl,motorcyclist,Yield Sign,persons,752,1,1,1,1.0,True,True,True
+traffictl,passenger,Missing,persons,1855,5,3,2,0.4,True,True,True
+traffictl,passenger,No Control,persons,1855,887,563,435,0.4904171364148816,False,False,False
+traffictl,passenger,Pedestrian Crossover,persons,1855,5,5,3,0.6,True,True,True
+traffictl,passenger,Stop Sign,persons,1855,116,78,46,0.39655172413793105,False,False,False
+traffictl,passenger,Traffic Controller,persons,1855,9,5,5,0.5555555555555556,True,True,True
+traffictl,passenger,Traffic Signal,persons,1855,832,490,389,0.4675480769230769,False,False,False
+traffictl,passenger,Yield Sign,persons,1855,1,1,0,0.0,True,True,True
+traffictl,pedestrian,Missing,persons,3110,5,4,5,1.0,True,True,True
+traffictl,pedestrian,No Control,persons,3110,1439,1355,1383,0.9610840861709521,False,False,False
+traffictl,pedestrian,Pedestrian Crossover,persons,3110,66,64,64,0.9696969696969697,False,False,False
+traffictl,pedestrian,Police Control,persons,3110,1,1,1,1.0,True,True,True
+traffictl,pedestrian,School Guard,persons,3110,1,1,1,1.0,True,True,True
+traffictl,pedestrian,Stop Sign,persons,3110,203,189,192,0.9458128078817734,False,False,False
+traffictl,pedestrian,Streetcar (Stop for),persons,3110,6,6,6,1.0,True,True,True
+traffictl,pedestrian,Traffic Controller,persons,3110,11,10,9,0.8181818181818182,True,True,True
+traffictl,pedestrian,Traffic Gate,persons,3110,2,2,2,1.0,True,True,True
+traffictl,pedestrian,Traffic Signal,persons,3110,1372,1269,1286,0.9373177842565598,False,False,False
+traffictl,pedestrian,Yield Sign,persons,3110,4,4,4,1.0,True,True,True
+impactype,cyclist,Cyclist Collision (internal code),persons,774,764,759,754,0.9869109947643979,False,False,False
+impactype,cyclist,Pedestrian Collision (internal code),persons,774,8,8,3,0.375,True,True,True
+impactype,cyclist,Turning Movement,persons,774,2,2,2,1.0,True,True,True
+impactype,driver,Angle,persons,3175,462,284,241,0.5216450216450217,False,False,False
+impactype,driver,Approaching Head On,persons,3175,403,231,221,0.5483870967741935,False,False,False
+impactype,driver,Cyclist Collision (internal code),persons,3175,41,36,13,0.3170731707317073,False,False,False
+impactype,driver,Missing,persons,3175,2,1,0,0.0,True,True,True
+impactype,driver,Other,persons,3175,19,16,10,0.5263157894736842,True,True,True
+impactype,driver,Pedestrian Collision (internal code),persons,3175,198,171,43,0.21717171717171718,False,False,False
+impactype,driver,Rear End,persons,3175,561,357,312,0.5561497326203209,False,False,False
+impactype,driver,SMV Other,persons,3175,507,500,430,0.8481262327416174,False,False,False
+impactype,driver,SMV Unattended Vehicle,persons,3175,56,55,49,0.875,False,False,False
+impactype,driver,Sideswipe,persons,3175,131,89,75,0.5725190839694656,False,False,False
+impactype,driver,Turning Movement,persons,3175,795,547,409,0.5144654088050314,False,False,False
+impactype,motorcyclist,Angle,persons,752,41,40,40,0.975609756097561,False,False,False
+impactype,motorcyclist,Approaching Head On,persons,752,19,17,17,0.8947368421052632,True,True,True
+impactype,motorcyclist,Cyclist Collision (internal code),persons,752,4,4,3,0.75,True,True,True
+impactype,motorcyclist,Other,persons,752,10,9,9,0.9,True,True,True
+impactype,motorcyclist,Pedestrian Collision (internal code),persons,752,19,19,12,0.631578947368421,True,True,True
+impactype,motorcyclist,Rear End,persons,752,83,78,81,0.9759036144578314,False,False,False
+impactype,motorcyclist,SMV Other,persons,752,162,148,157,0.9691358024691358,False,False,False
+impactype,motorcyclist,SMV Unattended Vehicle,persons,752,8,8,8,1.0,True,True,True
+impactype,motorcyclist,Sideswipe,persons,752,56,52,52,0.9285714285714286,False,False,False
+impactype,motorcyclist,Turning Movement,persons,752,350,332,339,0.9685714285714285,False,False,False
+impactype,passenger,Angle,persons,1855,272,156,114,0.41911764705882354,False,False,False
+impactype,passenger,Approaching Head On,persons,1855,211,112,82,0.3886255924170616,False,False,False
+impactype,passenger,Cyclist Collision (internal code),persons,1855,14,11,4,0.2857142857142857,True,True,True
+impactype,passenger,Missing,persons,1855,1,1,1,1.0,True,True,True
+impactype,passenger,Other,persons,1855,72,60,58,0.8055555555555556,False,False,False
+impactype,passenger,Pedestrian Collision (internal code),persons,1855,70,46,12,0.17142857142857143,False,False,False
+impactype,passenger,Rear End,persons,1855,333,185,143,0.4294294294294294,False,False,False
+impactype,passenger,SMV Other,persons,1855,334,221,199,0.5958083832335329,False,False,False
+impactype,passenger,SMV Unattended Vehicle,persons,1855,20,15,11,0.55,True,True,True
+impactype,passenger,Sideswipe,persons,1855,67,46,33,0.4925373134328358,False,False,False
+impactype,passenger,Turning Movement,persons,1855,461,292,223,0.4837310195227766,False,False,False
+impactype,pedestrian,Angle,persons,3110,1,1,1,1.0,True,True,True
+impactype,pedestrian,Other,persons,3110,1,1,1,1.0,True,True,True
+impactype,pedestrian,Pedestrian Collision (internal code),persons,3110,3102,2897,2945,0.9493874919406834,False,False,False
+impactype,pedestrian,SMV Other,persons,3110,6,6,6,1.0,True,True,True
+accloc,cyclist,At Intersection,persons,774,419,417,409,0.9761336515513126,False,False,False
+accloc,cyclist,At/Near Private Drive,persons,774,36,35,36,1.0,False,False,False
+accloc,cyclist,Intersection-Related,persons,774,54,52,52,0.9629629629629629,False,False,False
+accloc,cyclist,Non-Intersection,persons,774,80,80,79,0.9875,False,False,False
+accloc,cyclist,Not Recorded,persons,774,184,184,182,0.9891304347826086,False,False,False
+accloc,cyclist,Overpass or Bridge,persons,774,1,1,1,1.0,True,True,True
+accloc,driver,At Intersection,persons,3175,1432,1007,746,0.520949720670391,False,False,False
+accloc,driver,At/Near Private Drive,persons,3175,69,52,40,0.5797101449275363,False,False,False
+accloc,driver,Intersection-Related,persons,3175,199,136,105,0.5276381909547738,False,False,False
+accloc,driver,Laneway,persons,3175,1,1,1,1.0,True,True,True
+accloc,driver,Non-Intersection,persons,3175,491,378,314,0.639511201629328,False,False,False
+accloc,driver,Not Recorded,persons,3175,976,706,591,0.6055327868852459,False,False,False
+accloc,driver,Overpass or Bridge,persons,3175,3,3,3,1.0,True,True,True
+accloc,driver,Private Driveway,persons,3175,2,2,1,0.5,True,True,True
+accloc,driver,Underpass or Tunnel,persons,3175,2,2,2,1.0,True,True,True
+accloc,motorcyclist,At Intersection,persons,752,330,314,320,0.9696969696969697,False,False,False
+accloc,motorcyclist,At/Near Private Drive,persons,752,28,28,27,0.9642857142857143,True,True,True
+accloc,motorcyclist,Intersection-Related,persons,752,54,49,52,0.9629629629629629,False,False,False
+accloc,motorcyclist,Non-Intersection,persons,752,166,151,158,0.9518072289156626,False,False,False
+accloc,motorcyclist,Not Recorded,persons,752,172,163,159,0.9244186046511628,False,False,False
+accloc,motorcyclist,Trail,persons,752,1,1,1,1.0,True,True,True
+accloc,motorcyclist,Underpass or Tunnel,persons,752,1,1,1,1.0,True,True,True
+accloc,passenger,At Intersection,persons,1855,873,512,397,0.4547537227949599,False,False,False
+accloc,passenger,At/Near Private Drive,persons,1855,32,21,12,0.375,False,True,True
+accloc,passenger,Intersection-Related,persons,1855,124,81,65,0.5241935483870968,False,False,False
+accloc,passenger,Laneway,persons,1855,1,1,1,1.0,True,True,True
+accloc,passenger,Non-Intersection,persons,1855,276,172,133,0.48188405797101447,False,False,False
+accloc,passenger,Not Recorded,persons,1855,545,354,269,0.4935779816513762,False,False,False
+accloc,passenger,Overpass or Bridge,persons,1855,2,2,2,1.0,True,True,True
+accloc,passenger,Private Driveway,persons,1855,1,1,1,1.0,True,True,True
+accloc,passenger,Underpass or Tunnel,persons,1855,1,1,0,0.0,True,True,True
+accloc,pedestrian,At Intersection,persons,3110,1558,1454,1476,0.9473684210526315,False,False,False
+accloc,pedestrian,At Railway Crossing,persons,3110,1,1,1,1.0,True,True,True
+accloc,pedestrian,At/Near Private Drive,persons,3110,56,51,52,0.9285714285714286,False,False,False
+accloc,pedestrian,Intersection-Related,persons,3110,224,209,214,0.9553571428571429,False,False,False
+accloc,pedestrian,Laneway,persons,3110,7,4,3,0.42857142857142855,True,True,True
+accloc,pedestrian,Non-Intersection,persons,3110,422,395,406,0.9620853080568721,False,False,False
+accloc,pedestrian,Not Recorded,persons,3110,837,786,796,0.951015531660693,False,False,False
+accloc,pedestrian,Overpass or Bridge,persons,3110,2,2,2,1.0,True,True,True
+accloc,pedestrian,Private Driveway,persons,3110,3,3,3,1.0,True,True,True
+road_class,cyclist,Collector,persons,774,58,57,57,0.9827586206896551,False,False,False
+road_class,cyclist,Local,persons,774,48,48,48,1.0,False,False,False
+road_class,cyclist,Major Arterial,persons,774,493,490,481,0.9756592292089249,False,False,False
+road_class,cyclist,Minor Arterial,persons,774,175,174,173,0.9885714285714285,False,False,False
+road_class,driver,Collector,persons,3175,151,125,107,0.7086092715231788,False,False,False
+road_class,driver,Expressway,persons,3175,35,24,22,0.6285714285714286,False,True,True
+road_class,driver,Expressway Ramp,persons,3175,1,1,0,0.0,True,True,True
+road_class,driver,Laneway,persons,3175,2,2,2,1.0,True,True,True
+road_class,driver,Local,persons,3175,111,100,80,0.7207207207207207,False,False,False
+road_class,driver,Major Arterial,persons,3175,2317,1614,1262,0.5446698316788952,False,False,False
+road_class,driver,Major Arterial Ramp,persons,3175,1,1,1,1.0,True,True,True
+road_class,driver,Major Shoreline,persons,3175,1,1,0,0.0,True,True,True
+road_class,driver,Minor Arterial,persons,3175,452,346,274,0.6061946902654868,False,False,False
+road_class,driver,Missing,persons,3175,101,70,53,0.5247524752475248,False,False,False
+road_class,driver,Other,persons,3175,2,2,1,0.5,True,True,True
+road_class,driver,Pending,persons,3175,1,1,1,1.0,True,True,True
+road_class,motorcyclist,Collector,persons,752,44,41,41,0.9318181818181818,False,False,False
+road_class,motorcyclist,Expressway,persons,752,21,18,21,1.0,True,True,True
+road_class,motorcyclist,Expressway Ramp,persons,752,1,1,1,1.0,True,True,True
+road_class,motorcyclist,Local,persons,752,30,30,28,0.9333333333333333,False,False,False
+road_class,motorcyclist,Major Arterial,persons,752,487,455,465,0.9548254620123203,False,False,False
+road_class,motorcyclist,Major Arterial Ramp,persons,752,1,1,1,1.0,True,True,True
+road_class,motorcyclist,Minor Arterial,persons,752,141,136,136,0.9645390070921985,False,False,False
+road_class,motorcyclist,Missing,persons,752,26,24,24,0.9230769230769231,True,True,True
+road_class,motorcyclist,Other,persons,752,1,1,1,1.0,True,True,True
+road_class,passenger,Collector,persons,1855,87,60,56,0.6436781609195402,False,False,False
+road_class,passenger,Expressway,persons,1855,18,12,10,0.5555555555555556,True,True,True
+road_class,passenger,Expressway Ramp,persons,1855,2,1,1,0.5,True,True,True
+road_class,passenger,Laneway,persons,1855,1,1,1,1.0,True,True,True
+road_class,passenger,Local,persons,1855,60,44,36,0.6,False,False,False
+road_class,passenger,Major Arterial,persons,1855,1332,819,608,0.45645645645645644,False,False,False
+road_class,passenger,Major Shoreline,persons,1855,4,1,1,0.25,True,True,True
+road_class,passenger,Minor Arterial,persons,1855,273,162,128,0.46886446886446886,False,False,False
+road_class,passenger,Missing,persons,1855,72,41,35,0.4861111111111111,False,False,False
+road_class,passenger,Other,persons,1855,5,3,3,0.6,True,True,True
+road_class,passenger,Pending,persons,1855,1,1,1,1.0,True,True,True
+road_class,pedestrian,Collector,persons,3110,185,176,177,0.9567567567567568,False,False,False
+road_class,pedestrian,Expressway,persons,3110,11,9,8,0.7272727272727273,True,True,True
+road_class,pedestrian,Expressway Ramp,persons,3110,2,2,2,1.0,True,True,True
+road_class,pedestrian,Laneway,persons,3110,3,3,2,0.6666666666666666,True,True,True
+road_class,pedestrian,Local,persons,3110,180,169,169,0.9388888888888889,False,False,False
+road_class,pedestrian,Major Arterial,persons,3110,2239,2080,2124,0.9486377847253238,False,False,False
+road_class,pedestrian,Minor Arterial,persons,3110,474,450,455,0.959915611814346,False,False,False
+road_class,pedestrian,Missing,persons,3110,11,11,11,1.0,True,True,True
+road_class,pedestrian,Other,persons,3110,4,4,4,1.0,True,True,True
+road_class,pedestrian,Pending,persons,3110,1,1,1,1.0,True,True,True
+month,cyclist,1,persons,774,15,15,15,1.0,True,True,True
+month,cyclist,2,persons,774,16,16,15,0.9375,True,True,True
+month,cyclist,3,persons,774,32,32,32,1.0,False,False,False
+month,cyclist,4,persons,774,44,43,42,0.9545454545454546,False,False,False
+month,cyclist,5,persons,774,82,82,81,0.9878048780487805,False,False,False
+month,cyclist,6,persons,774,125,125,123,0.984,False,False,False
+month,cyclist,7,persons,774,91,90,91,1.0,False,False,False
+month,cyclist,8,persons,774,99,97,96,0.9696969696969697,False,False,False
+month,cyclist,9,persons,774,107,106,105,0.9813084112149533,False,False,False
+month,cyclist,10,persons,774,71,71,69,0.971830985915493,False,False,False
+month,cyclist,11,persons,774,65,65,64,0.9846153846153847,False,False,False
+month,cyclist,12,persons,774,27,27,26,0.9629629629629629,True,True,True
+month,driver,1,persons,3175,266,189,154,0.5789473684210527,False,False,False
+month,driver,2,persons,3175,227,166,131,0.5770925110132159,False,False,False
+month,driver,3,persons,3175,252,177,153,0.6071428571428571,False,False,False
+month,driver,4,persons,3175,251,177,132,0.5258964143426295,False,False,False
+month,driver,5,persons,3175,287,197,164,0.5714285714285714,False,False,False
+month,driver,6,persons,3175,263,192,139,0.5285171102661597,False,False,False
+month,driver,7,persons,3175,283,206,159,0.5618374558303887,False,False,False
+month,driver,8,persons,3175,292,208,152,0.5205479452054794,False,False,False
+month,driver,9,persons,3175,305,216,170,0.5573770491803278,False,False,False
+month,driver,10,persons,3175,270,200,166,0.6148148148148148,False,False,False
+month,driver,11,persons,3175,246,184,147,0.5975609756097561,False,False,False
+month,driver,12,persons,3175,233,175,136,0.5836909871244635,False,False,False
+month,motorcyclist,1,persons,752,3,3,3,1.0,True,True,True
+month,motorcyclist,2,persons,752,2,2,2,1.0,True,True,True
+month,motorcyclist,3,persons,752,18,18,18,1.0,True,True,True
+month,motorcyclist,4,persons,752,52,51,50,0.9615384615384616,False,False,False
+month,motorcyclist,5,persons,752,95,85,90,0.9473684210526315,False,False,False
+month,motorcyclist,6,persons,752,116,110,111,0.9568965517241379,False,False,False
+month,motorcyclist,7,persons,752,110,105,105,0.9545454545454546,False,False,False
+month,motorcyclist,8,persons,752,134,127,132,0.9850746268656716,False,False,False
+month,motorcyclist,9,persons,752,113,104,105,0.9292035398230089,False,False,False
+month,motorcyclist,10,persons,752,73,68,68,0.9315068493150684,False,False,False
+month,motorcyclist,11,persons,752,26,25,25,0.9615384615384616,True,True,True
+month,motorcyclist,12,persons,752,10,9,9,0.9,True,True,True
+month,passenger,1,persons,1855,142,87,64,0.4507042253521127,False,False,False
+month,passenger,2,persons,1855,123,77,71,0.5772357723577236,False,False,False
+month,passenger,3,persons,1855,119,79,57,0.4789915966386555,False,False,False
+month,passenger,4,persons,1855,164,96,77,0.4695121951219512,False,False,False
+month,passenger,5,persons,1855,169,94,76,0.44970414201183434,False,False,False
+month,passenger,6,persons,1855,175,103,74,0.4228571428571429,False,False,False
+month,passenger,7,persons,1855,199,122,90,0.45226130653266333,False,False,False
+month,passenger,8,persons,1855,189,113,81,0.42857142857142855,False,False,False
+month,passenger,9,persons,1855,162,109,78,0.48148148148148145,False,False,False
+month,passenger,10,persons,1855,140,86,66,0.4714285714285714,False,False,False
+month,passenger,11,persons,1855,127,79,68,0.5354330708661418,False,False,False
+month,passenger,12,persons,1855,146,100,78,0.5342465753424658,False,False,False
+month,pedestrian,1,persons,3110,258,247,249,0.9651162790697675,False,False,False
+month,pedestrian,2,persons,3110,220,205,211,0.9590909090909091,False,False,False
+month,pedestrian,3,persons,3110,231,218,219,0.948051948051948,False,False,False
+month,pedestrian,4,persons,3110,177,173,171,0.9661016949152542,False,False,False
+month,pedestrian,5,persons,3110,196,186,188,0.9591836734693877,False,False,False
+month,pedestrian,6,persons,3110,262,238,239,0.9122137404580153,False,False,False
+month,pedestrian,7,persons,3110,232,208,218,0.9396551724137931,False,False,False
+month,pedestrian,8,persons,3110,270,249,251,0.9296296296296296,False,False,False
+month,pedestrian,9,persons,3110,266,255,257,0.9661654135338346,False,False,False
+month,pedestrian,10,persons,3110,343,319,328,0.956268221574344,False,False,False
+month,pedestrian,11,persons,3110,332,308,317,0.9548192771084337,False,False,False
+month,pedestrian,12,persons,3110,323,299,305,0.9442724458204335,False,False,False
+day_of_week,cyclist,0,persons,774,101,101,99,0.9801980198019802,False,False,False
+day_of_week,cyclist,1,persons,774,127,126,122,0.9606299212598425,False,False,False
+day_of_week,cyclist,2,persons,774,119,119,119,1.0,False,False,False
+day_of_week,cyclist,3,persons,774,137,136,135,0.9854014598540146,False,False,False
+day_of_week,cyclist,4,persons,774,108,107,107,0.9907407407407407,False,False,False
+day_of_week,cyclist,5,persons,774,91,90,90,0.989010989010989,False,False,False
+day_of_week,cyclist,6,persons,774,91,90,87,0.9560439560439561,False,False,False
+day_of_week,driver,0,persons,3175,442,318,247,0.5588235294117647,False,False,False
+day_of_week,driver,1,persons,3175,478,326,268,0.5606694560669456,False,False,False
+day_of_week,driver,2,persons,3175,457,331,258,0.5645514223194749,False,False,False
+day_of_week,driver,3,persons,3175,371,273,220,0.5929919137466307,False,False,False
+day_of_week,driver,4,persons,3175,495,360,273,0.5515151515151515,False,False,False
+day_of_week,driver,5,persons,3175,455,326,265,0.5824175824175825,False,False,False
+day_of_week,driver,6,persons,3175,477,353,272,0.570230607966457,False,False,False
+day_of_week,motorcyclist,0,persons,752,96,89,91,0.9479166666666666,False,False,False
+day_of_week,motorcyclist,1,persons,752,84,82,82,0.9761904761904762,False,False,False
+day_of_week,motorcyclist,2,persons,752,94,91,92,0.9787234042553191,False,False,False
+day_of_week,motorcyclist,3,persons,752,109,101,104,0.9541284403669725,False,False,False
+day_of_week,motorcyclist,4,persons,752,118,114,115,0.9745762711864406,False,False,False
+day_of_week,motorcyclist,5,persons,752,142,129,129,0.9084507042253521,False,False,False
+day_of_week,motorcyclist,6,persons,752,109,101,105,0.963302752293578,False,False,False
+day_of_week,passenger,0,persons,1855,245,150,113,0.46122448979591835,False,False,False
+day_of_week,passenger,1,persons,1855,223,148,123,0.5515695067264574,False,False,False
+day_of_week,passenger,2,persons,1855,203,143,102,0.5024630541871922,False,False,False
+day_of_week,passenger,3,persons,1855,194,133,106,0.5463917525773195,False,False,False
+day_of_week,passenger,4,persons,1855,289,182,127,0.43944636678200694,False,False,False
+day_of_week,passenger,5,persons,1855,309,181,134,0.4336569579288026,False,False,False
+day_of_week,passenger,6,persons,1855,392,208,175,0.44642857142857145,False,False,False
+day_of_week,pedestrian,0,persons,3110,422,406,412,0.976303317535545,False,False,False
+day_of_week,pedestrian,1,persons,3110,478,456,460,0.9623430962343096,False,False,False
+day_of_week,pedestrian,2,persons,3110,486,447,458,0.9423868312757202,False,False,False
+day_of_week,pedestrian,3,persons,3110,482,451,454,0.941908713692946,False,False,False
+day_of_week,pedestrian,4,persons,3110,515,487,490,0.9514563106796117,False,False,False
+day_of_week,pedestrian,5,persons,3110,404,365,372,0.9207920792079208,False,False,False
+day_of_week,pedestrian,6,persons,3110,323,293,307,0.9504643962848297,False,False,False
+hour,cyclist,0,persons,774,13,12,12,0.9230769230769231,True,True,True
+hour,cyclist,1,persons,774,12,12,11,0.9166666666666666,True,True,True
+hour,cyclist,2,persons,774,9,9,9,1.0,True,True,True
+hour,cyclist,3,persons,774,5,5,5,1.0,True,True,True
+hour,cyclist,4,persons,774,2,2,2,1.0,True,True,True
+hour,cyclist,5,persons,774,9,9,9,1.0,True,True,True
+hour,cyclist,6,persons,774,15,15,14,0.9333333333333333,True,True,True
+hour,cyclist,7,persons,774,26,26,26,1.0,True,True,True
+hour,cyclist,8,persons,774,42,42,41,0.9761904761904762,False,False,False
+hour,cyclist,9,persons,774,40,40,39,0.975,False,False,False
+hour,cyclist,10,persons,774,41,41,41,1.0,False,False,False
+hour,cyclist,11,persons,774,33,33,32,0.9696969696969697,False,False,False
+hour,cyclist,12,persons,774,36,36,35,0.9722222222222222,False,False,False
+hour,cyclist,13,persons,774,40,40,39,0.975,False,False,False
+hour,cyclist,14,persons,774,49,48,47,0.9591836734693877,False,False,False
+hour,cyclist,15,persons,774,53,52,50,0.9433962264150944,False,False,False
+hour,cyclist,16,persons,774,53,53,53,1.0,False,False,False
+hour,cyclist,17,persons,774,60,60,60,1.0,False,False,False
+hour,cyclist,18,persons,774,73,73,73,1.0,False,False,False
+hour,cyclist,19,persons,774,46,45,46,1.0,False,False,False
+hour,cyclist,20,persons,774,33,32,31,0.9393939393939394,False,False,False
+hour,cyclist,21,persons,774,40,40,40,1.0,False,False,False
+hour,cyclist,22,persons,774,21,21,21,1.0,True,True,True
+hour,cyclist,23,persons,774,23,23,23,1.0,True,True,True
+hour,driver,0,persons,3175,120,84,68,0.5666666666666667,False,False,False
+hour,driver,1,persons,3175,89,72,53,0.5955056179775281,False,False,False
+hour,driver,2,persons,3175,113,90,73,0.6460176991150443,False,False,False
+hour,driver,3,persons,3175,106,86,64,0.6037735849056604,False,False,False
+hour,driver,4,persons,3175,43,36,29,0.6744186046511628,False,False,False
+hour,driver,5,persons,3175,87,63,58,0.6666666666666666,False,False,False
+hour,driver,6,persons,3175,120,79,68,0.5666666666666667,False,False,False
+hour,driver,7,persons,3175,100,71,58,0.58,False,False,False
+hour,driver,8,persons,3175,111,80,63,0.5675675675675675,False,False,False
+hour,driver,9,persons,3175,130,92,67,0.5153846153846153,False,False,False
+hour,driver,10,persons,3175,144,94,79,0.5486111111111112,False,False,False
+hour,driver,11,persons,3175,145,108,92,0.6344827586206897,False,False,False
+hour,driver,12,persons,3175,153,102,85,0.5555555555555556,False,False,False
+hour,driver,13,persons,3175,159,106,84,0.5283018867924528,False,False,False
+hour,driver,14,persons,3175,182,131,109,0.5989010989010989,False,False,False
+hour,driver,15,persons,3175,170,122,94,0.5529411764705883,False,False,False
+hour,driver,16,persons,3175,193,134,106,0.5492227979274611,False,False,False
+hour,driver,17,persons,3175,164,120,97,0.5914634146341463,False,False,False
+hour,driver,18,persons,3175,168,123,93,0.5535714285714286,False,False,False
+hour,driver,19,persons,3175,126,97,71,0.5634920634920635,False,False,False
+hour,driver,20,persons,3175,165,111,84,0.509090909090909,False,False,False
+hour,driver,21,persons,3175,138,101,76,0.5507246376811594,False,False,False
+hour,driver,22,persons,3175,124,94,71,0.5725806451612904,False,False,False
+hour,driver,23,persons,3175,125,91,61,0.488,False,False,False
+hour,motorcyclist,0,persons,752,28,24,27,0.9642857142857143,True,True,True
+hour,motorcyclist,1,persons,752,23,18,22,0.9565217391304348,True,True,True
+hour,motorcyclist,2,persons,752,12,10,10,0.8333333333333334,True,True,True
+hour,motorcyclist,3,persons,752,10,8,9,0.9,True,True,True
+hour,motorcyclist,4,persons,752,3,3,3,1.0,True,True,True
+hour,motorcyclist,5,persons,752,5,5,5,1.0,True,True,True
+hour,motorcyclist,6,persons,752,17,17,16,0.9411764705882353,True,True,True
+hour,motorcyclist,7,persons,752,18,18,18,1.0,True,True,True
+hour,motorcyclist,8,persons,752,13,13,13,1.0,True,True,True
+hour,motorcyclist,9,persons,752,14,14,14,1.0,True,True,True
+hour,motorcyclist,10,persons,752,22,21,22,1.0,True,True,True
+hour,motorcyclist,11,persons,752,19,19,19,1.0,True,True,True
+hour,motorcyclist,12,persons,752,40,38,37,0.925,False,False,False
+hour,motorcyclist,13,persons,752,40,40,38,0.95,False,False,False
+hour,motorcyclist,14,persons,752,39,39,37,0.9487179487179487,False,False,False
+hour,motorcyclist,15,persons,752,53,51,51,0.9622641509433962,False,False,False
+hour,motorcyclist,16,persons,752,48,47,48,1.0,False,False,False
+hour,motorcyclist,17,persons,752,53,52,53,1.0,False,False,False
+hour,motorcyclist,18,persons,752,61,58,58,0.9508196721311475,False,False,False
+hour,motorcyclist,19,persons,752,56,53,53,0.9464285714285714,False,False,False
+hour,motorcyclist,20,persons,752,53,46,47,0.8867924528301887,False,False,False
+hour,motorcyclist,21,persons,752,46,41,44,0.9565217391304348,False,False,False
+hour,motorcyclist,22,persons,752,50,45,47,0.94,False,False,False
+hour,motorcyclist,23,persons,752,29,27,27,0.9310344827586207,True,True,True
+hour,passenger,0,persons,1855,98,55,47,0.47959183673469385,False,False,False
+hour,passenger,1,persons,1855,76,42,41,0.5394736842105263,False,False,False
+hour,passenger,2,persons,1855,76,47,37,0.4868421052631579,False,False,False
+hour,passenger,3,persons,1855,99,60,55,0.5555555555555556,False,False,False
+hour,passenger,4,persons,1855,31,18,16,0.5161290322580645,False,True,True
+hour,passenger,5,persons,1855,47,27,22,0.46808510638297873,False,True,True
+hour,passenger,6,persons,1855,36,29,22,0.6111111111111112,False,True,True
+hour,passenger,7,persons,1855,23,19,12,0.5217391304347826,True,True,True
+hour,passenger,8,persons,1855,38,32,19,0.5,False,False,False
+hour,passenger,9,persons,1855,40,34,23,0.575,False,False,False
+hour,passenger,10,persons,1855,64,38,28,0.4375,False,False,False
+hour,passenger,11,persons,1855,69,46,35,0.5072463768115942,False,False,False
+hour,passenger,12,persons,1855,81,49,38,0.4691358024691358,False,False,False
+hour,passenger,13,persons,1855,97,51,36,0.3711340206185567,False,False,False
+hour,passenger,14,persons,1855,84,56,34,0.40476190476190477,False,False,False
+hour,passenger,15,persons,1855,95,67,60,0.631578947368421,False,False,False
+hour,passenger,16,persons,1855,105,69,41,0.3904761904761905,False,False,False
+hour,passenger,17,persons,1855,113,62,48,0.4247787610619469,False,False,False
+hour,passenger,18,persons,1855,88,59,44,0.5,False,False,False
+hour,passenger,19,persons,1855,89,51,32,0.3595505617977528,False,False,False
+hour,passenger,20,persons,1855,114,67,49,0.4298245614035088,False,False,False
+hour,passenger,21,persons,1855,102,64,45,0.4411764705882353,False,False,False
+hour,passenger,22,persons,1855,96,58,49,0.5104166666666666,False,False,False
+hour,passenger,23,persons,1855,94,45,47,0.5,False,False,False
+hour,pedestrian,0,persons,3110,79,71,74,0.9367088607594937,False,False,False
+hour,pedestrian,1,persons,3110,56,53,54,0.9642857142857143,False,False,False
+hour,pedestrian,2,persons,3110,74,66,69,0.9324324324324325,False,False,False
+hour,pedestrian,3,persons,3110,45,43,43,0.9555555555555556,False,False,False
+hour,pedestrian,4,persons,3110,25,25,25,1.0,True,True,True
+hour,pedestrian,5,persons,3110,33,33,33,1.0,False,False,False
+hour,pedestrian,6,persons,3110,115,113,114,0.991304347826087,False,False,False
+hour,pedestrian,7,persons,3110,115,110,112,0.9739130434782609,False,False,False
+hour,pedestrian,8,persons,3110,137,127,131,0.9562043795620438,False,False,False
+hour,pedestrian,9,persons,3110,157,150,152,0.9681528662420382,False,False,False
+hour,pedestrian,10,persons,3110,128,123,126,0.984375,False,False,False
+hour,pedestrian,11,persons,3110,143,130,134,0.9370629370629371,False,False,False
+hour,pedestrian,12,persons,3110,130,119,124,0.9538461538461539,False,False,False
+hour,pedestrian,13,persons,3110,143,126,134,0.9370629370629371,False,False,False
+hour,pedestrian,14,persons,3110,167,151,145,0.8682634730538922,False,False,False
+hour,pedestrian,15,persons,3110,179,165,166,0.9273743016759777,False,False,False
+hour,pedestrian,16,persons,3110,155,143,143,0.9225806451612903,False,False,False
+hour,pedestrian,17,persons,3110,210,195,194,0.9238095238095239,False,False,False
+hour,pedestrian,18,persons,3110,228,215,219,0.9605263157894737,False,False,False
+hour,pedestrian,19,persons,3110,216,207,208,0.9629629629629629,False,False,False
+hour,pedestrian,20,persons,3110,175,165,170,0.9714285714285714,False,False,False
+hour,pedestrian,21,persons,3110,161,150,155,0.9627329192546584,False,False,False
+hour,pedestrian,22,persons,3110,136,126,127,0.9338235294117647,False,False,False
+hour,pedestrian,23,persons,3110,103,99,101,0.9805825242718447,False,False,False

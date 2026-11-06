@@ -1,0 +1,4 @@
+population,unit,rows,collisions,severe_prevalence,ci_lower,ci_upper,n_resamples,seed
+A — Known injury,persons clustered within collisions,9666,6575,0.7358783364369956,0.725022477145496,0.746992872463304,2000,42
+B — Multi-person only,persons clustered within collisions,4842,1751,0.47273853779429986,0.46026656001136496,0.4857028035281377,2000,42
+C — Blank as non-severe,persons clustered within collisions,16159,6575,0.44018813045361715,0.4348387178427048,0.44539459483365623,2000,42
