@@ -1,0 +1,412 @@
+predictor,analysis_stratum,level,unit,applicable_n,persons,collisions,severe_count,severe_proportion,sparse_rows,sparse_collisions,sparse_level
+road_user,Overall applicable population,cyclist,persons,9666,774,769,759,0.9806201550387597,False,False,False
+road_user,Overall applicable population,driver,persons,9666,3175,2287,1803,0.5678740157480315,False,False,False
+road_user,Overall applicable population,motorcyclist,persons,9666,752,707,718,0.9547872340425532,False,False,False
+road_user,Overall applicable population,passenger,persons,9666,1855,1145,880,0.4743935309973046,False,False,False
+road_user,Overall applicable population,pedestrian,persons,9666,3110,2905,2953,0.9495176848874598,False,False,False
+road_user,cyclist,cyclist,persons,774,774,769,759,0.9806201550387597,False,False,False
+road_user,driver,driver,persons,3175,3175,2287,1803,0.5678740157480315,False,False,False
+road_user,motorcyclist,motorcyclist,persons,752,752,707,718,0.9547872340425532,False,False,False
+road_user,passenger,passenger,persons,1855,1855,1145,880,0.4743935309973046,False,False,False
+road_user,pedestrian,pedestrian,persons,3110,3110,2905,2953,0.9495176848874598,False,False,False
+invage,Overall applicable population,0–17,persons,9666,676,533,428,0.6331360946745562,False,False,False
+invage,Overall applicable population,18–24,persons,9666,1461,1155,991,0.6783025325119781,False,False,False
+invage,Overall applicable population,25–34,persons,9666,1818,1585,1335,0.7343234323432343,False,False,False
+invage,Overall applicable population,35–44,persons,9666,1433,1266,1035,0.7222609909281228,False,False,False
+invage,Overall applicable population,45–54,persons,9666,1395,1265,1025,0.7347670250896058,False,False,False
+invage,Overall applicable population,55–64,persons,9666,1127,1046,861,0.7639751552795031,False,False,False
+invage,Overall applicable population,65–74,persons,9666,804,743,651,0.8097014925373134,False,False,False
+invage,Overall applicable population,75–98,persons,9666,832,758,719,0.8641826923076923,False,False,False
+invage,Overall applicable population,99 / possible top-code,persons,9666,1,1,1,1.0,True,True,True
+invage,Overall applicable population,Missing,persons,9666,119,100,67,0.5630252100840336,False,False,False
+invage,cyclist,0–17,persons,774,49,49,49,1.0,False,False,False
+invage,cyclist,18–24,persons,774,122,121,118,0.9672131147540983,False,False,False
+invage,cyclist,25–34,persons,774,176,176,169,0.9602272727272727,False,False,False
+invage,cyclist,35–44,persons,774,135,135,134,0.9925925925925926,False,False,False
+invage,cyclist,45–54,persons,774,139,139,138,0.9928057553956835,False,False,False
+invage,cyclist,55–64,persons,774,94,94,94,1.0,False,False,False
+invage,cyclist,65–74,persons,774,41,41,40,0.975609756097561,False,False,False
+invage,cyclist,75–98,persons,774,15,15,15,1.0,True,True,True
+invage,cyclist,Missing,persons,774,3,3,2,0.6666666666666666,True,True,True
+invage,driver,0–17,persons,3175,38,38,20,0.5263157894736842,False,False,False
+invage,driver,18–24,persons,3175,464,456,253,0.5452586206896551,False,False,False
+invage,driver,25–34,persons,3175,644,604,359,0.5574534161490683,False,False,False
+invage,driver,35–44,persons,3175,574,527,310,0.5400696864111498,False,False,False
+invage,driver,45–54,persons,3175,565,521,300,0.5309734513274337,False,False,False
+invage,driver,55–64,persons,3175,412,390,247,0.5995145631067961,False,False,False
+invage,driver,65–74,persons,3175,249,241,156,0.6265060240963856,False,False,False
+invage,driver,75–98,persons,3175,220,214,150,0.6818181818181818,False,False,False
+invage,driver,Missing,persons,3175,9,9,8,0.8888888888888888,True,True,True
+invage,motorcyclist,0–17,persons,752,10,10,9,0.9,True,True,True
+invage,motorcyclist,18–24,persons,752,125,120,117,0.936,False,False,False
+invage,motorcyclist,25–34,persons,752,249,238,234,0.9397590361445783,False,False,False
+invage,motorcyclist,35–44,persons,752,174,168,168,0.9655172413793104,False,False,False
+invage,motorcyclist,45–54,persons,752,118,118,116,0.9830508474576272,False,False,False
+invage,motorcyclist,55–64,persons,752,60,60,59,0.9833333333333333,False,False,False
+invage,motorcyclist,65–74,persons,752,10,10,10,1.0,True,True,True
+invage,motorcyclist,75–98,persons,752,3,3,3,1.0,True,True,True
+invage,motorcyclist,Missing,persons,752,3,3,2,0.6666666666666666,True,True,True
+invage,passenger,0–17,persons,1855,326,225,127,0.3895705521472393,False,False,False
+invage,passenger,18–24,persons,1855,428,313,202,0.4719626168224299,False,False,False
+invage,passenger,25–34,persons,1855,292,246,140,0.4794520547945205,False,False,False
+invage,passenger,35–44,persons,1855,196,176,98,0.5,False,False,False
+invage,passenger,45–54,persons,1855,167,150,76,0.4550898203592814,False,False,False
+invage,passenger,55–64,persons,1855,155,140,70,0.45161290322580644,False,False,False
+invage,passenger,65–74,persons,1855,109,101,64,0.5871559633027523,False,False,False
+invage,passenger,75–98,persons,1855,124,110,89,0.717741935483871,False,False,False
+invage,passenger,Missing,persons,1855,58,42,14,0.2413793103448276,False,False,False
+invage,pedestrian,0–17,persons,3110,253,232,223,0.8814229249011858,False,False,False
+invage,pedestrian,18–24,persons,3110,322,310,301,0.9347826086956522,False,False,False
+invage,pedestrian,25–34,persons,3110,457,439,433,0.9474835886214442,False,False,False
+invage,pedestrian,35–44,persons,3110,354,345,325,0.9180790960451978,False,False,False
+invage,pedestrian,45–54,persons,3110,406,402,395,0.9729064039408867,False,False,False
+invage,pedestrian,55–64,persons,3110,406,401,391,0.9630541871921182,False,False,False
+invage,pedestrian,65–74,persons,3110,395,386,381,0.9645569620253165,False,False,False
+invage,pedestrian,75–98,persons,3110,470,458,462,0.9829787234042553,False,False,False
+invage,pedestrian,99 / possible top-code,persons,3110,1,1,1,1.0,True,True,True
+invage,pedestrian,Missing,persons,3110,46,43,41,0.8913043478260869,False,False,False
+vehtype,Overall applicable population,Automobile or Station Wagon,persons,4762,2980,2182,1711,0.5741610738255034,False,False,False
+vehtype,Overall applicable population,Bicycle,persons,4762,767,765,753,0.9817470664928292,False,False,False
+vehtype,Overall applicable population,Bus - Other,persons,4762,2,2,1,0.5,True,True,True
+vehtype,Overall applicable population,Construction Equipment,persons,4762,2,1,1,0.5,True,True,True
+vehtype,Overall applicable population,Delivery Van,persons,4762,23,22,12,0.5217391304347826,True,True,True
+vehtype,Overall applicable population,Intercity Coach Bus,persons,4762,3,3,1,0.3333333333333333,True,True,True
+vehtype,Overall applicable population,Missing,persons,4762,79,78,58,0.7341772151898734,False,False,False
+vehtype,Overall applicable population,Moped,persons,4762,23,23,22,0.9565217391304348,True,True,True
+vehtype,Overall applicable population,Motorcycle,persons,4762,684,676,662,0.9678362573099415,False,False,False
+vehtype,Overall applicable population,Municipal Transit Bus (TTC),persons,4762,33,31,15,0.45454545454545453,False,False,False
+vehtype,Overall applicable population,Off-Road Four Wheels,persons,4762,1,1,1,1.0,True,True,True
+vehtype,Overall applicable population,Off-Road Other,persons,4762,1,1,1,1.0,True,True,True
+vehtype,Overall applicable population,Off-Road Two Wheels,persons,4762,1,1,1,1.0,True,True,True
+vehtype,Overall applicable population,Other Emergency Vehicle,persons,4762,1,1,1,1.0,True,True,True
+vehtype,Overall applicable population,Passenger Van,persons,4762,41,40,25,0.6097560975609756,False,False,False
+vehtype,Overall applicable population,Pickup Truck,persons,4762,52,52,26,0.5,False,False,False
+vehtype,Overall applicable population,Police Vehicle,persons,4762,3,3,1,0.3333333333333333,True,True,True
+vehtype,Overall applicable population,Streetcar,persons,4762,3,3,0,0.0,True,True,True
+vehtype,Overall applicable population,Tow Truck,persons,4762,3,3,1,0.3333333333333333,True,True,True
+vehtype,Overall applicable population,Truck - Closed,persons,4762,9,9,7,0.7777777777777778,True,True,True
+vehtype,Overall applicable population,Truck - Dump,persons,4762,7,7,1,0.14285714285714285,True,True,True
+vehtype,Overall applicable population,Truck - Open (Flatbed),persons,4762,34,33,13,0.38235294117647056,False,False,False
+vehtype,Overall applicable population,Truck - Other,persons,4762,3,3,1,0.3333333333333333,True,True,True
+vehtype,Overall applicable population,Truck - Tractor,persons,4762,3,3,2,0.6666666666666666,True,True,True
+vehtype,Overall applicable population,Unknown,persons,4762,4,3,4,1.0,True,True,True
+vehtype,cyclist,Bicycle,persons,774,767,765,753,0.9817470664928292,False,False,False
+vehtype,cyclist,Missing,persons,774,6,6,5,0.8333333333333334,True,True,True
+vehtype,cyclist,Police Vehicle,persons,774,1,1,1,1.0,True,True,True
+vehtype,driver,Automobile or Station Wagon,persons,3175,2924,2160,1675,0.5728454172366622,False,False,False
+vehtype,driver,Bus - Other,persons,3175,2,2,1,0.5,True,True,True
+vehtype,driver,Construction Equipment,persons,3175,1,1,0,0.0,True,True,True
+vehtype,driver,Delivery Van,persons,3175,23,22,12,0.5217391304347826,True,True,True
+vehtype,driver,Intercity Coach Bus,persons,3175,2,2,0,0.0,True,True,True
+vehtype,driver,Missing,persons,3175,34,33,25,0.7352941176470589,False,False,False
+vehtype,driver,Municipal Transit Bus (TTC),persons,3175,31,29,13,0.41935483870967744,False,True,True
+vehtype,driver,Off-Road Four Wheels,persons,3175,1,1,1,1.0,True,True,True
+vehtype,driver,Off-Road Other,persons,3175,1,1,1,1.0,True,True,True
+vehtype,driver,Other Emergency Vehicle,persons,3175,1,1,1,1.0,True,True,True
+vehtype,driver,Passenger Van,persons,3175,39,38,23,0.5897435897435898,False,False,False
+vehtype,driver,Pickup Truck,persons,3175,52,52,26,0.5,False,False,False
+vehtype,driver,Police Vehicle,persons,3175,2,2,0,0.0,True,True,True
+vehtype,driver,Streetcar,persons,3175,3,3,0,0.0,True,True,True
+vehtype,driver,Tow Truck,persons,3175,3,3,1,0.3333333333333333,True,True,True
+vehtype,driver,Truck - Closed,persons,3175,9,9,7,0.7777777777777778,True,True,True
+vehtype,driver,Truck - Dump,persons,3175,7,7,1,0.14285714285714285,True,True,True
+vehtype,driver,Truck - Open (Flatbed),persons,3175,34,33,13,0.38235294117647056,False,False,False
+vehtype,driver,Truck - Other,persons,3175,3,3,1,0.3333333333333333,True,True,True
+vehtype,driver,Truck - Tractor,persons,3175,3,3,2,0.6666666666666666,True,True,True
+vehtype,motorcyclist,Automobile or Station Wagon,persons,752,5,5,5,1.0,True,True,True
+vehtype,motorcyclist,Missing,persons,752,39,39,28,0.717948717948718,False,False,False
+vehtype,motorcyclist,Moped,persons,752,23,23,22,0.9565217391304348,True,True,True
+vehtype,motorcyclist,Motorcycle,persons,752,684,676,662,0.9678362573099415,False,False,False
+vehtype,motorcyclist,Off-Road Two Wheels,persons,752,1,1,1,1.0,True,True,True
+vehtype,passenger,Automobile or Station Wagon,persons,37,35,26,15,0.42857142857142855,False,True,True
+vehtype,passenger,Municipal Transit Bus (TTC),persons,37,2,2,2,1.0,True,True,True
+vehtype,pedestrian,Automobile or Station Wagon,persons,24,16,16,16,1.0,True,True,True
+vehtype,pedestrian,Construction Equipment,persons,24,1,1,1,1.0,True,True,True
+vehtype,pedestrian,Intercity Coach Bus,persons,24,1,1,1,1.0,True,True,True
+vehtype,pedestrian,Passenger Van,persons,24,2,2,2,1.0,True,True,True
+vehtype,pedestrian,Unknown,persons,24,4,3,4,1.0,True,True,True
+manoeuvre,Overall applicable population,Changing Lanes,persons,4865,111,110,93,0.8378378378378378,False,False,False
+manoeuvre,Overall applicable population,Disabled,persons,4865,1,1,1,1.0,True,True,True
+manoeuvre,Overall applicable population,Going Ahead,persons,4865,3404,2998,2481,0.7288484136310224,False,False,False
+manoeuvre,Overall applicable population,Making U-Turn,persons,4865,45,42,27,0.6,False,False,False
+manoeuvre,Overall applicable population,Merging,persons,4865,10,10,9,0.9,True,True,True
+manoeuvre,Overall applicable population,Missing,persons,4865,47,47,34,0.723404255319149,False,False,False
+manoeuvre,Overall applicable population,Other,persons,4865,136,109,98,0.7205882352941176,False,False,False
+manoeuvre,Overall applicable population,Overtaking,persons,4865,55,55,49,0.8909090909090909,False,False,False
+manoeuvre,Overall applicable population,Parked,persons,4865,4,4,3,0.75,True,True,True
+manoeuvre,Overall applicable population,Pulling Away from Shoulder or Curb,persons,4865,8,8,6,0.75,True,True,True
+manoeuvre,Overall applicable population,Pulling Onto Shoulder or Toward Curb,persons,4865,13,13,11,0.8461538461538461,True,True,True
+manoeuvre,Overall applicable population,Reversing,persons,4865,14,14,12,0.8571428571428571,True,True,True
+manoeuvre,Overall applicable population,Slowing or Stopping,persons,4865,121,113,81,0.6694214876033058,False,False,False
+manoeuvre,Overall applicable population,Stopped,persons,4865,282,239,136,0.48226950354609927,False,False,False
+manoeuvre,Overall applicable population,Turning Left,persons,4865,493,490,268,0.5436105476673428,False,False,False
+manoeuvre,Overall applicable population,Turning Right,persons,4865,65,64,47,0.7230769230769231,False,False,False
+manoeuvre,Overall applicable population,Unknown,persons,4865,56,55,50,0.8928571428571429,False,False,False
+manoeuvre,cyclist,Changing Lanes,persons,774,25,25,25,1.0,True,True,True
+manoeuvre,cyclist,Going Ahead,persons,774,613,612,600,0.9787928221859706,False,False,False
+manoeuvre,cyclist,Making U-Turn,persons,774,3,3,3,1.0,True,True,True
+manoeuvre,cyclist,Merging,persons,774,4,4,4,1.0,True,True,True
+manoeuvre,cyclist,Missing,persons,774,6,6,5,0.8333333333333334,True,True,True
+manoeuvre,cyclist,Other,persons,774,10,10,10,1.0,True,True,True
+manoeuvre,cyclist,Overtaking,persons,774,21,21,21,1.0,True,True,True
+manoeuvre,cyclist,Pulling Away from Shoulder or Curb,persons,774,1,1,1,1.0,True,True,True
+manoeuvre,cyclist,Pulling Onto Shoulder or Toward Curb,persons,774,2,2,2,1.0,True,True,True
+manoeuvre,cyclist,Slowing or Stopping,persons,774,5,5,5,1.0,True,True,True
+manoeuvre,cyclist,Stopped,persons,774,15,15,15,1.0,True,True,True
+manoeuvre,cyclist,Turning Left,persons,774,48,48,47,0.9791666666666666,False,False,False
+manoeuvre,cyclist,Turning Right,persons,774,10,10,10,1.0,True,True,True
+manoeuvre,cyclist,Unknown,persons,774,11,11,11,1.0,True,True,True
+manoeuvre,driver,Changing Lanes,persons,3175,61,61,43,0.7049180327868853,False,False,False
+manoeuvre,driver,Going Ahead,persons,3175,2138,1764,1252,0.5855940130963517,False,False,False
+manoeuvre,driver,Making U-Turn,persons,3175,38,38,22,0.5789473684210527,False,False,False
+manoeuvre,driver,Merging,persons,3175,4,4,3,0.75,True,True,True
+manoeuvre,driver,Missing,persons,3175,2,2,2,1.0,True,True,True
+manoeuvre,driver,Other,persons,3175,17,17,11,0.6470588235294118,True,True,True
+manoeuvre,driver,Overtaking,persons,3175,20,20,15,0.75,True,True,True
+manoeuvre,driver,Parked,persons,3175,4,4,3,0.75,True,True,True
+manoeuvre,driver,Pulling Away from Shoulder or Curb,persons,3175,5,5,3,0.6,True,True,True
+manoeuvre,driver,Pulling Onto Shoulder or Toward Curb,persons,3175,11,11,9,0.8181818181818182,True,True,True
+manoeuvre,driver,Reversing,persons,3175,14,14,12,0.8571428571428571,True,True,True
+manoeuvre,driver,Slowing or Stopping,persons,3175,98,90,58,0.5918367346938775,False,False,False
+manoeuvre,driver,Stopped,persons,3175,261,219,115,0.44061302681992337,False,False,False
+manoeuvre,driver,Turning Left,persons,3175,429,426,205,0.47785547785547783,False,False,False
+manoeuvre,driver,Turning Right,persons,3175,45,44,27,0.6,False,False,False
+manoeuvre,driver,Unknown,persons,3175,28,28,23,0.8214285714285714,True,True,True
+manoeuvre,motorcyclist,Changing Lanes,persons,752,25,24,25,1.0,True,True,True
+manoeuvre,motorcyclist,Going Ahead,persons,752,617,613,597,0.9675850891410048,False,False,False
+manoeuvre,motorcyclist,Merging,persons,752,2,2,2,1.0,True,True,True
+manoeuvre,motorcyclist,Missing,persons,752,39,39,27,0.6923076923076923,False,False,False
+manoeuvre,motorcyclist,Other,persons,752,3,3,2,0.6666666666666666,True,True,True
+manoeuvre,motorcyclist,Overtaking,persons,752,14,14,13,0.9285714285714286,True,True,True
+manoeuvre,motorcyclist,Pulling Away from Shoulder or Curb,persons,752,2,2,2,1.0,True,True,True
+manoeuvre,motorcyclist,Slowing or Stopping,persons,752,17,17,17,1.0,True,True,True
+manoeuvre,motorcyclist,Stopped,persons,752,5,5,5,1.0,True,True,True
+manoeuvre,motorcyclist,Turning Left,persons,752,16,16,16,1.0,True,True,True
+manoeuvre,motorcyclist,Turning Right,persons,752,10,10,10,1.0,True,True,True
+manoeuvre,motorcyclist,Unknown,persons,752,2,2,2,1.0,True,True,True
+manoeuvre,passenger,Going Ahead,persons,61,7,6,3,0.42857142857142855,True,True,True
+manoeuvre,passenger,Making U-Turn,persons,61,3,1,1,0.3333333333333333,True,True,True
+manoeuvre,passenger,Other,persons,61,50,28,22,0.44,False,True,True
+manoeuvre,passenger,Stopped,persons,61,1,1,1,1.0,True,True,True
+manoeuvre,pedestrian,Disabled,persons,103,1,1,1,1.0,True,True,True
+manoeuvre,pedestrian,Going Ahead,persons,103,29,28,29,1.0,True,True,True
+manoeuvre,pedestrian,Making U-Turn,persons,103,1,1,1,1.0,True,True,True
+manoeuvre,pedestrian,Other,persons,103,56,52,53,0.9464285714285714,False,False,False
+manoeuvre,pedestrian,Slowing or Stopping,persons,103,1,1,1,1.0,True,True,True
+manoeuvre,pedestrian,Unknown,persons,103,15,14,14,0.9333333333333333,True,True,True
+initdir,Overall applicable population,East,persons,7833,1858,1716,1445,0.7777179763186222,False,False,False
+initdir,Overall applicable population,Missing,persons,7833,276,247,238,0.8623188405797102,False,False,False
+initdir,Overall applicable population,North,persons,7833,1785,1674,1410,0.7899159663865546,False,False,False
+initdir,Overall applicable population,South,persons,7833,1702,1575,1353,0.7949471210340776,False,False,False
+initdir,Overall applicable population,Unknown,persons,7833,479,423,438,0.9144050104384134,False,False,False
+initdir,Overall applicable population,West,persons,7833,1733,1611,1363,0.7864974033467974,False,False,False
+initdir,cyclist,East,persons,774,239,238,235,0.9832635983263598,False,False,False
+initdir,cyclist,Missing,persons,774,5,5,4,0.8,True,True,True
+initdir,cyclist,North,persons,774,138,137,136,0.9855072463768116,False,False,False
+initdir,cyclist,South,persons,774,182,182,178,0.978021978021978,False,False,False
+initdir,cyclist,Unknown,persons,774,1,1,1,1.0,True,True,True
+initdir,cyclist,West,persons,774,209,209,205,0.9808612440191388,False,False,False
+initdir,driver,East,persons,3175,836,749,459,0.5490430622009569,False,False,False
+initdir,driver,Missing,persons,3175,22,19,16,0.7272727272727273,True,True,True
+initdir,driver,North,persons,3175,743,683,418,0.5625841184387618,False,False,False
+initdir,driver,South,persons,3175,762,683,445,0.583989501312336,False,False,False
+initdir,driver,Unknown,persons,3175,2,2,2,1.0,True,True,True
+initdir,driver,West,persons,3175,810,723,463,0.571604938271605,False,False,False
+initdir,motorcyclist,East,persons,752,205,201,197,0.9609756097560975,False,False,False
+initdir,motorcyclist,Missing,persons,752,38,38,27,0.7105263157894737,False,False,False
+initdir,motorcyclist,North,persons,752,171,170,165,0.9649122807017544,False,False,False
+initdir,motorcyclist,South,persons,752,157,156,155,0.9872611464968153,False,False,False
+initdir,motorcyclist,West,persons,752,181,179,174,0.9613259668508287,False,False,False
+initdir,passenger,East,persons,22,6,5,2,0.3333333333333333,True,True,True
+initdir,passenger,North,persons,22,5,2,2,0.4,True,True,True
+initdir,passenger,South,persons,22,7,4,6,0.8571428571428571,True,True,True
+initdir,passenger,Unknown,persons,22,1,1,1,1.0,True,True,True
+initdir,passenger,West,persons,22,3,3,3,1.0,True,True,True
+initdir,pedestrian,East,persons,3110,572,544,552,0.965034965034965,False,False,False
+initdir,pedestrian,Missing,persons,3110,211,185,191,0.9052132701421801,False,False,False
+initdir,pedestrian,North,persons,3110,728,691,689,0.9464285714285714,False,False,False
+initdir,pedestrian,South,persons,3110,594,562,569,0.9579124579124579,False,False,False
+initdir,pedestrian,Unknown,persons,3110,475,419,434,0.9136842105263158,False,False,False
+initdir,pedestrian,West,persons,3110,530,507,518,0.9773584905660377,False,False,False
+pedact,Overall applicable population,Coming from behind parked vehicle or object,persons,3110,36,35,35,0.9722222222222222,False,False,False
+pedact,Overall applicable population,Crossing - marked crosswalk without right-of-way,persons,3110,17,17,17,1.0,True,True,True
+pedact,Overall applicable population,Crossing - no traffic control,persons,3110,706,674,684,0.9688385269121813,False,False,False
+pedact,Overall applicable population,Crossing - pedestrian crossover,persons,3110,63,61,61,0.9682539682539683,False,False,False
+pedact,Overall applicable population,Crossing with right-of-way (intersection),persons,3110,964,905,912,0.946058091286307,False,False,False
+pedact,Overall applicable population,Crossing without right-of-way (intersection),persons,3110,424,411,413,0.9740566037735849,False,False,False
+pedact,Overall applicable population,Missing,persons,3110,41,37,38,0.926829268292683,False,False,False
+pedact,Overall applicable population,On sidewalk or shoulder,persons,3110,269,203,222,0.8252788104089219,False,False,False
+pedact,Overall applicable population,Other,persons,3110,225,217,217,0.9644444444444444,False,False,False
+pedact,Overall applicable population,Person getting on/off school bus,persons,3110,2,2,2,1.0,True,True,True
+pedact,Overall applicable population,Person getting on/off vehicle,persons,3110,39,38,38,0.9743589743589743,False,False,False
+pedact,Overall applicable population,Playing or working on highway,persons,3110,24,23,22,0.9166666666666666,True,True,True
+pedact,Overall applicable population,Pushing or working on vehicle,persons,3110,16,15,16,1.0,True,True,True
+pedact,Overall applicable population,Running onto roadway,persons,3110,229,223,226,0.9868995633187773,False,False,False
+pedact,Overall applicable population,Unknown,persons,3110,2,2,1,0.5,True,True,True
+pedact,Overall applicable population,Walking on roadway against traffic,persons,3110,23,20,21,0.9130434782608695,True,True,True
+pedact,Overall applicable population,Walking on roadway with traffic,persons,3110,30,30,28,0.9333333333333333,False,False,False
+pedact,pedestrian,Coming from behind parked vehicle or object,persons,3110,36,35,35,0.9722222222222222,False,False,False
+pedact,pedestrian,Crossing - marked crosswalk without right-of-way,persons,3110,17,17,17,1.0,True,True,True
+pedact,pedestrian,Crossing - no traffic control,persons,3110,706,674,684,0.9688385269121813,False,False,False
+pedact,pedestrian,Crossing - pedestrian crossover,persons,3110,63,61,61,0.9682539682539683,False,False,False
+pedact,pedestrian,Crossing with right-of-way (intersection),persons,3110,964,905,912,0.946058091286307,False,False,False
+pedact,pedestrian,Crossing without right-of-way (intersection),persons,3110,424,411,413,0.9740566037735849,False,False,False
+pedact,pedestrian,Missing,persons,3110,41,37,38,0.926829268292683,False,False,False
+pedact,pedestrian,On sidewalk or shoulder,persons,3110,269,203,222,0.8252788104089219,False,False,False
+pedact,pedestrian,Other,persons,3110,225,217,217,0.9644444444444444,False,False,False
+pedact,pedestrian,Person getting on/off school bus,persons,3110,2,2,2,1.0,True,True,True
+pedact,pedestrian,Person getting on/off vehicle,persons,3110,39,38,38,0.9743589743589743,False,False,False
+pedact,pedestrian,Playing or working on highway,persons,3110,24,23,22,0.9166666666666666,True,True,True
+pedact,pedestrian,Pushing or working on vehicle,persons,3110,16,15,16,1.0,True,True,True
+pedact,pedestrian,Running onto roadway,persons,3110,229,223,226,0.9868995633187773,False,False,False
+pedact,pedestrian,Unknown,persons,3110,2,2,1,0.5,True,True,True
+pedact,pedestrian,Walking on roadway against traffic,persons,3110,23,20,21,0.9130434782608695,True,True,True
+pedact,pedestrian,Walking on roadway with traffic,persons,3110,30,30,28,0.9333333333333333,False,False,False
+pedcond,Overall applicable population,Ability Impaired - Alcohol,persons,3110,41,40,40,0.975609756097561,False,False,False
+pedcond,Overall applicable population,Ability Impaired - Alcohol Over .08,persons,3110,12,12,12,1.0,True,True,True
+pedcond,Overall applicable population,Ability Impaired - Drugs,persons,3110,10,10,10,1.0,True,True,True
+pedcond,Overall applicable population,Fatigue/Fell Asleep,persons,3110,2,2,2,1.0,True,True,True
+pedcond,Overall applicable population,Had Been Drinking,persons,3110,214,207,207,0.9672897196261683,False,False,False
+pedcond,Overall applicable population,Inattentive,persons,3110,553,537,543,0.9819168173598554,False,False,False
+pedcond,Overall applicable population,Medical or Physical Disability,persons,3110,72,72,71,0.9861111111111112,False,False,False
+pedcond,Overall applicable population,Missing,persons,3110,49,45,46,0.9387755102040817,False,False,False
+pedcond,Overall applicable population,Normal,persons,3110,1724,1598,1613,0.935614849187935,False,False,False
+pedcond,Overall applicable population,Other Condition,persons,3110,72,71,71,0.9861111111111112,False,False,False
+pedcond,Overall applicable population,Unknown,persons,3110,361,332,338,0.9362880886426593,False,False,False
+pedcond,pedestrian,Ability Impaired - Alcohol,persons,3110,41,40,40,0.975609756097561,False,False,False
+pedcond,pedestrian,Ability Impaired - Alcohol Over .08,persons,3110,12,12,12,1.0,True,True,True
+pedcond,pedestrian,Ability Impaired - Drugs,persons,3110,10,10,10,1.0,True,True,True
+pedcond,pedestrian,Fatigue/Fell Asleep,persons,3110,2,2,2,1.0,True,True,True
+pedcond,pedestrian,Had Been Drinking,persons,3110,214,207,207,0.9672897196261683,False,False,False
+pedcond,pedestrian,Inattentive,persons,3110,553,537,543,0.9819168173598554,False,False,False
+pedcond,pedestrian,Medical or Physical Disability,persons,3110,72,72,71,0.9861111111111112,False,False,False
+pedcond,pedestrian,Missing,persons,3110,49,45,46,0.9387755102040817,False,False,False
+pedcond,pedestrian,Normal,persons,3110,1724,1598,1613,0.935614849187935,False,False,False
+pedcond,pedestrian,Other Condition,persons,3110,72,71,71,0.9861111111111112,False,False,False
+pedcond,pedestrian,Unknown,persons,3110,361,332,338,0.9362880886426593,False,False,False
+pedtype,Overall applicable population,Driver going straight hits pedestrian crossing with right-of-way (at intersection),persons,3110,173,149,155,0.8959537572254336,False,False,False
+pedtype,Overall applicable population,Driver going straight hits pedestrian crossing without right-of-way (at intersection),persons,3110,518,502,506,0.9768339768339769,False,False,False
+pedtype,Overall applicable population,Driver hits pedestrian at PXO/pedestrian midblock signal,persons,3110,64,62,62,0.96875,False,False,False
+pedtype,Overall applicable population,Driver hits pedestrian at midblock,persons,3110,776,748,757,0.9755154639175257,False,False,False
+pedtype,Overall applicable population,Driver hits pedestrian at private driveway,persons,3110,38,37,36,0.9473684210526315,False,False,False
+pedtype,Overall applicable population,Driver hits pedestrian in parking lot,persons,3110,3,3,3,1.0,True,True,True
+pedtype,Overall applicable population,Driver hits pedestrian on sidewalk or shoulder,persons,3110,247,181,201,0.8137651821862348,False,False,False
+pedtype,Overall applicable population,Driver hits pedestrian walking or running out from between parked vehicles (at midblock),persons,3110,28,28,28,1.0,True,True,True
+pedtype,Overall applicable population,Driver reversing hits pedestrian,persons,3110,79,76,75,0.9493670886075949,False,False,False
+pedtype,Overall applicable population,Driver turns left into pedestrian crossing with right-of-way (at intersection),persons,3110,612,580,580,0.9477124183006536,False,False,False
+pedtype,Overall applicable population,Driver turns left into pedestrian crossing without right-of-way (at intersection),persons,3110,85,78,79,0.9294117647058824,False,False,False
+pedtype,Overall applicable population,Driver turns right into pedestrian crossing with right-of-way (at intersection),persons,3110,177,172,173,0.9774011299435028,False,False,False
+pedtype,Overall applicable population,Driver turns right into pedestrian crossing without right-of-way (at intersection),persons,3110,19,19,19,1.0,True,True,True
+pedtype,Overall applicable population,Missing,persons,3110,41,39,39,0.9512195121951219,False,False,False
+pedtype,Overall applicable population,Other,persons,3110,80,74,76,0.95,False,False,False
+pedtype,Overall applicable population,Transit vehicle driver hits pedestrian anywhere along roadway,persons,3110,148,143,144,0.972972972972973,False,False,False
+pedtype,Overall applicable population,Unknown,persons,3110,22,20,20,0.9090909090909091,True,True,True
+pedtype,pedestrian,Driver going straight hits pedestrian crossing with right-of-way (at intersection),persons,3110,173,149,155,0.8959537572254336,False,False,False
+pedtype,pedestrian,Driver going straight hits pedestrian crossing without right-of-way (at intersection),persons,3110,518,502,506,0.9768339768339769,False,False,False
+pedtype,pedestrian,Driver hits pedestrian at PXO/pedestrian midblock signal,persons,3110,64,62,62,0.96875,False,False,False
+pedtype,pedestrian,Driver hits pedestrian at midblock,persons,3110,776,748,757,0.9755154639175257,False,False,False
+pedtype,pedestrian,Driver hits pedestrian at private driveway,persons,3110,38,37,36,0.9473684210526315,False,False,False
+pedtype,pedestrian,Driver hits pedestrian in parking lot,persons,3110,3,3,3,1.0,True,True,True
+pedtype,pedestrian,Driver hits pedestrian on sidewalk or shoulder,persons,3110,247,181,201,0.8137651821862348,False,False,False
+pedtype,pedestrian,Driver hits pedestrian walking or running out from between parked vehicles (at midblock),persons,3110,28,28,28,1.0,True,True,True
+pedtype,pedestrian,Driver reversing hits pedestrian,persons,3110,79,76,75,0.9493670886075949,False,False,False
+pedtype,pedestrian,Driver turns left into pedestrian crossing with right-of-way (at intersection),persons,3110,612,580,580,0.9477124183006536,False,False,False
+pedtype,pedestrian,Driver turns left into pedestrian crossing without right-of-way (at intersection),persons,3110,85,78,79,0.9294117647058824,False,False,False
+pedtype,pedestrian,Driver turns right into pedestrian crossing with right-of-way (at intersection),persons,3110,177,172,173,0.9774011299435028,False,False,False
+pedtype,pedestrian,Driver turns right into pedestrian crossing without right-of-way (at intersection),persons,3110,19,19,19,1.0,True,True,True
+pedtype,pedestrian,Missing,persons,3110,41,39,39,0.9512195121951219,False,False,False
+pedtype,pedestrian,Other,persons,3110,80,74,76,0.95,False,False,False
+pedtype,pedestrian,Transit vehicle driver hits pedestrian anywhere along roadway,persons,3110,148,143,144,0.972972972972973,False,False,False
+pedtype,pedestrian,Unknown,persons,3110,22,20,20,0.9090909090909091,True,True,True
+cyclistype,Overall applicable population,"Cyclist falls off bicycle, no contact with motorist",persons,774,5,5,5,1.0,True,True,True
+cyclistype,Overall applicable population,Cyclist hits parked vehicle,persons,774,8,8,8,1.0,True,True,True
+cyclistype,Overall applicable population,Cyclist hits pedestrian,persons,774,8,8,3,0.375,True,True,True
+cyclistype,Overall applicable population,Cyclist loses control and hits object (e.g. pole or TTC track),persons,774,14,14,14,1.0,True,True,True
+cyclistype,Overall applicable population,Cyclist makes U-turn in front of driver,persons,774,2,2,2,1.0,True,True,True
+cyclistype,Overall applicable population,Cyclist rides off sidewalk into road at midblock,persons,774,6,6,6,1.0,True,True,True
+cyclistype,Overall applicable population,Cyclist turns left into path of driver,persons,774,40,40,40,1.0,False,False,False
+cyclistype,Overall applicable population,Cyclist turns right into path of driver,persons,774,5,5,5,1.0,True,True,True
+cyclistype,Overall applicable population,"Cyclist without right-of-way rides into path of driver (at intersection, laneway, or driveway)",persons,774,112,112,111,0.9910714285714286,False,False,False
+cyclistype,Overall applicable population,Dooring,persons,774,51,51,50,0.9803921568627451,False,False,False
+cyclistype,Overall applicable population,Driver hits cyclist at PXO (travelling in same direction or cyclist riding across crosswalk),persons,774,2,2,2,1.0,True,True,True
+cyclistype,Overall applicable population,Driver loses control and hits cyclist,persons,774,4,4,4,1.0,True,True,True
+cyclistype,Overall applicable population,Driver makes U-turn in front of cyclist,persons,774,9,8,8,0.8888888888888888,True,True,True
+cyclistype,Overall applicable population,Driver reversing hits cyclist,persons,774,6,6,6,1.0,True,True,True
+cyclistype,Overall applicable population,Driver turns left into path of cyclist,persons,774,138,137,138,1.0,False,False,False
+cyclistype,Overall applicable population,"Driver turns right at non-signalized intersection (e.g. stop, yield, no control, driveway) and hits cyclist",persons,774,49,49,49,1.0,False,False,False
+cyclistype,Overall applicable population,Driver turns right on green or amber at signalized intersection and hits cyclist,persons,774,34,34,34,1.0,False,False,False
+cyclistype,Overall applicable population,Driver turns right on red at signalized intersection and hits cyclist,persons,774,29,29,29,1.0,True,True,True
+cyclistype,Overall applicable population,"Driver without right-of-way drives into path of cyclist (at intersection, laneway, or driveway)",persons,774,54,54,53,0.9814814814814815,False,False,False
+cyclistype,Overall applicable population,Insufficient information to describe collision,persons,774,22,22,22,1.0,True,True,True
+cyclistype,Overall applicable population,Missing,persons,774,10,10,9,0.9,True,True,True
+cyclistype,Overall applicable population,Rear end with cyclist and driver travelling in same direction,persons,774,58,58,56,0.9655172413793104,False,False,False
+cyclistype,Overall applicable population,Sideswipe with cyclist and driver travelling in same direction,persons,774,108,108,105,0.9722222222222222,False,False,False
+cyclistype,cyclist,"Cyclist falls off bicycle, no contact with motorist",persons,774,5,5,5,1.0,True,True,True
+cyclistype,cyclist,Cyclist hits parked vehicle,persons,774,8,8,8,1.0,True,True,True
+cyclistype,cyclist,Cyclist hits pedestrian,persons,774,8,8,3,0.375,True,True,True
+cyclistype,cyclist,Cyclist loses control and hits object (e.g. pole or TTC track),persons,774,14,14,14,1.0,True,True,True
+cyclistype,cyclist,Cyclist makes U-turn in front of driver,persons,774,2,2,2,1.0,True,True,True
+cyclistype,cyclist,Cyclist rides off sidewalk into road at midblock,persons,774,6,6,6,1.0,True,True,True
+cyclistype,cyclist,Cyclist turns left into path of driver,persons,774,40,40,40,1.0,False,False,False
+cyclistype,cyclist,Cyclist turns right into path of driver,persons,774,5,5,5,1.0,True,True,True
+cyclistype,cyclist,"Cyclist without right-of-way rides into path of driver (at intersection, laneway, or driveway)",persons,774,112,112,111,0.9910714285714286,False,False,False
+cyclistype,cyclist,Dooring,persons,774,51,51,50,0.9803921568627451,False,False,False
+cyclistype,cyclist,Driver hits cyclist at PXO (travelling in same direction or cyclist riding across crosswalk),persons,774,2,2,2,1.0,True,True,True
+cyclistype,cyclist,Driver loses control and hits cyclist,persons,774,4,4,4,1.0,True,True,True
+cyclistype,cyclist,Driver makes U-turn in front of cyclist,persons,774,9,8,8,0.8888888888888888,True,True,True
+cyclistype,cyclist,Driver reversing hits cyclist,persons,774,6,6,6,1.0,True,True,True
+cyclistype,cyclist,Driver turns left into path of cyclist,persons,774,138,137,138,1.0,False,False,False
+cyclistype,cyclist,"Driver turns right at non-signalized intersection (e.g. stop, yield, no control, driveway) and hits cyclist",persons,774,49,49,49,1.0,False,False,False
+cyclistype,cyclist,Driver turns right on green or amber at signalized intersection and hits cyclist,persons,774,34,34,34,1.0,False,False,False
+cyclistype,cyclist,Driver turns right on red at signalized intersection and hits cyclist,persons,774,29,29,29,1.0,True,True,True
+cyclistype,cyclist,"Driver without right-of-way drives into path of cyclist (at intersection, laneway, or driveway)",persons,774,54,54,53,0.9814814814814815,False,False,False
+cyclistype,cyclist,Insufficient information to describe collision,persons,774,22,22,22,1.0,True,True,True
+cyclistype,cyclist,Missing,persons,774,10,10,9,0.9,True,True,True
+cyclistype,cyclist,Rear end with cyclist and driver travelling in same direction,persons,774,58,58,56,0.9655172413793104,False,False,False
+cyclistype,cyclist,Sideswipe with cyclist and driver travelling in same direction,persons,774,108,108,105,0.9722222222222222,False,False,False
+cycact,Overall applicable population,Disobeyed Traffic Control,persons,774,80,80,79,0.9875,False,False,False
+cycact,Overall applicable population,Driving Properly,persons,774,421,420,412,0.9786223277909739,False,False,False
+cycact,Overall applicable population,Failed to Yield Right of Way,persons,774,56,56,56,1.0,False,False,False
+cycact,Overall applicable population,Following too Close,persons,774,4,4,4,1.0,True,True,True
+cycact,Overall applicable population,Improper Lane Change,persons,774,21,21,21,1.0,True,True,True
+cycact,Overall applicable population,Improper Passing,persons,774,19,19,19,1.0,True,True,True
+cycact,Overall applicable population,Improper Turn,persons,774,24,24,24,1.0,True,True,True
+cycact,Overall applicable population,Lost control,persons,774,39,39,38,0.9743589743589743,False,False,False
+cycact,Overall applicable population,Missing,persons,774,23,23,22,0.9565217391304348,True,True,True
+cycact,Overall applicable population,Other,persons,774,74,73,72,0.972972972972973,False,False,False
+cycact,Overall applicable population,Speed too Fast For Condition,persons,774,8,8,7,0.875,True,True,True
+cycact,Overall applicable population,Wrong Way on One Way Road,persons,774,5,5,5,1.0,True,True,True
+cycact,cyclist,Disobeyed Traffic Control,persons,774,80,80,79,0.9875,False,False,False
+cycact,cyclist,Driving Properly,persons,774,421,420,412,0.9786223277909739,False,False,False
+cycact,cyclist,Failed to Yield Right of Way,persons,774,56,56,56,1.0,False,False,False
+cycact,cyclist,Following too Close,persons,774,4,4,4,1.0,True,True,True
+cycact,cyclist,Improper Lane Change,persons,774,21,21,21,1.0,True,True,True
+cycact,cyclist,Improper Passing,persons,774,19,19,19,1.0,True,True,True
+cycact,cyclist,Improper Turn,persons,774,24,24,24,1.0,True,True,True
+cycact,cyclist,Lost control,persons,774,39,39,38,0.9743589743589743,False,False,False
+cycact,cyclist,Missing,persons,774,23,23,22,0.9565217391304348,True,True,True
+cycact,cyclist,Other,persons,774,74,73,72,0.972972972972973,False,False,False
+cycact,cyclist,Speed too Fast For Condition,persons,774,8,8,7,0.875,True,True,True
+cycact,cyclist,Wrong Way on One Way Road,persons,774,5,5,5,1.0,True,True,True
+cyccond,Overall applicable population,Ability Impaired - Alcohol,persons,774,4,4,4,1.0,True,True,True
+cyccond,Overall applicable population,Ability Impaired - Alcohol Over .08,persons,774,1,1,1,1.0,True,True,True
+cyccond,Overall applicable population,Ability Impaired - Drugs,persons,774,2,2,2,1.0,True,True,True
+cyccond,Overall applicable population,Fatigue/Fell Asleep,persons,774,2,2,2,1.0,True,True,True
+cyccond,Overall applicable population,Had Been Drinking,persons,774,29,29,28,0.9655172413793104,True,True,True
+cyccond,Overall applicable population,Inattentive,persons,774,107,107,107,1.0,False,False,False
+cyccond,Overall applicable population,Medical or Physical Disability,persons,774,3,3,3,1.0,True,True,True
+cyccond,Overall applicable population,Missing,persons,774,24,24,23,0.9583333333333334,True,True,True
+cyccond,Overall applicable population,Normal,persons,774,519,518,507,0.976878612716763,False,False,False
+cyccond,Overall applicable population,Other Condition,persons,774,10,9,10,1.0,True,True,True
+cyccond,Overall applicable population,Unknown,persons,774,73,73,72,0.9863013698630136,False,False,False
+cyccond,cyclist,Ability Impaired - Alcohol,persons,774,4,4,4,1.0,True,True,True
+cyccond,cyclist,Ability Impaired - Alcohol Over .08,persons,774,1,1,1,1.0,True,True,True
+cyccond,cyclist,Ability Impaired - Drugs,persons,774,2,2,2,1.0,True,True,True
+cyccond,cyclist,Fatigue/Fell Asleep,persons,774,2,2,2,1.0,True,True,True
+cyccond,cyclist,Had Been Drinking,persons,774,29,29,28,0.9655172413793104,True,True,True
+cyccond,cyclist,Inattentive,persons,774,107,107,107,1.0,False,False,False
+cyccond,cyclist,Medical or Physical Disability,persons,774,3,3,3,1.0,True,True,True
+cyccond,cyclist,Missing,persons,774,24,24,23,0.9583333333333334,True,True,True
+cyccond,cyclist,Normal,persons,774,519,518,507,0.976878612716763,False,False,False
+cyccond,cyclist,Other Condition,persons,774,10,9,10,1.0,True,True,True
+cyccond,cyclist,Unknown,persons,774,73,73,72,0.9863013698630136,False,False,False

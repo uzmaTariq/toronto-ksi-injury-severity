@@ -1,0 +1,157 @@
+predictor,unit,level,rows,collisions,severe_count,nonsevere_count,severe_proportion,fewer_than_30_rows,fewer_than_30_collisions,sparse_level,near_perfect_association
+accloc,persons,At Railway Crossing,1,1,1,0,1.0,True,True,True,False
+accloc,persons,Laneway,9,5,5,4,0.5555555555555556,True,True,True,False
+accloc,persons,Overpass or Bridge,8,8,8,0,1.0,True,True,True,False
+accloc,persons,Private Driveway,6,5,5,1,0.8333333333333334,True,True,True,False
+accloc,persons,Trail,1,1,1,0,1.0,True,True,True,False
+accloc,persons,Underpass or Tunnel,4,3,3,1,0.75,True,True,True,False
+traffictl,persons,Missing,18,11,12,6,0.6666666666666666,True,True,True,False
+traffictl,persons,Police Control,1,1,1,0,1.0,True,True,True,False
+traffictl,persons,School Guard,2,1,1,1,0.5,True,True,True,False
+traffictl,persons,Streetcar (Stop for),6,6,6,0,1.0,True,True,True,False
+traffictl,persons,Traffic Gate,2,2,2,0,1.0,True,True,True,False
+traffictl,persons,Yield Sign,11,8,8,3,0.7272727272727273,True,True,True,False
+impactype,persons,Missing,3,1,1,2,0.3333333333333333,True,True,True,False
+visible,persons,"Airborne Matter (Fog, Mist, Smoke, Dust)",24,18,19,5,0.7916666666666666,True,True,True,False
+visible,persons,Drifting Snow,14,8,10,4,0.7142857142857143,True,True,True,False
+visible,persons,Freezing Rain or Hail,31,17,18,13,0.5806451612903226,False,True,True,False
+visible,persons,Missing,12,10,10,2,0.8333333333333334,True,True,True,False
+visible,persons,Strong Wind,4,4,4,0,1.0,True,True,True,False
+light,persons,Other,2,2,2,0,1.0,True,True,True,False
+rdsfcond,persons,Ice,53,23,28,25,0.5283018867924528,False,True,True,False
+rdsfcond,persons,Loose Sand or Gravel,8,6,6,2,0.75,True,True,True,False
+rdsfcond,persons,Missing,14,11,11,3,0.7857142857142857,True,True,True,False
+rdsfcond,persons,Packed Snow,23,18,18,5,0.782608695652174,True,True,True,False
+rdsfcond,persons,Spilled Liquid,1,1,1,0,1.0,True,True,True,False
+road_class,persons,Expressway Ramp,6,4,4,2,0.6666666666666666,True,True,True,False
+road_class,persons,Laneway,6,5,5,1,0.8333333333333334,True,True,True,False
+road_class,persons,Major Arterial Ramp,2,2,2,0,1.0,True,True,True,False
+road_class,persons,Major Shoreline,5,1,1,4,0.2,True,True,True,False
+road_class,persons,Other,12,9,9,3,0.75,True,True,True,False
+road_class,persons,Pending,3,3,3,0,1.0,True,True,True,False
+vehtype,persons,Bus - Other,2,2,1,1,0.5,True,True,True,False
+vehtype,persons,Construction Equipment,2,1,1,1,0.5,True,True,True,False
+vehtype,persons,Delivery Van,23,22,12,11,0.5217391304347826,True,True,True,False
+vehtype,persons,Intercity Coach Bus,3,3,1,2,0.3333333333333333,True,True,True,False
+vehtype,persons,Moped,23,23,22,1,0.9565217391304348,True,True,True,False
+vehtype,persons,Off-Road Four Wheels,1,1,1,0,1.0,True,True,True,False
+vehtype,persons,Off-Road Other,1,1,1,0,1.0,True,True,True,False
+vehtype,persons,Off-Road Two Wheels,1,1,1,0,1.0,True,True,True,False
+vehtype,persons,Other Emergency Vehicle,1,1,1,0,1.0,True,True,True,False
+vehtype,persons,Police Vehicle,3,3,1,2,0.3333333333333333,True,True,True,False
+vehtype,persons,Streetcar,3,3,0,3,0.0,True,True,True,False
+vehtype,persons,Tow Truck,3,3,1,2,0.3333333333333333,True,True,True,False
+vehtype,persons,Truck - Closed,9,9,7,2,0.7777777777777778,True,True,True,False
+vehtype,persons,Truck - Dump,7,7,1,6,0.14285714285714285,True,True,True,False
+vehtype,persons,Truck - Other,3,3,1,2,0.3333333333333333,True,True,True,False
+vehtype,persons,Truck - Tractor,3,3,2,1,0.6666666666666666,True,True,True,False
+vehtype,persons,Unknown,4,3,4,0,1.0,True,True,True,False
+pedact,persons,Crossing - marked crosswalk without right-of-way,17,17,17,0,1.0,True,True,True,False
+pedact,persons,Person getting on/off school bus,2,2,2,0,1.0,True,True,True,False
+pedact,persons,Playing or working on highway,24,23,22,2,0.9166666666666666,True,True,True,False
+pedact,persons,Pushing or working on vehicle,16,15,16,0,1.0,True,True,True,False
+pedact,persons,Unknown,2,2,1,1,0.5,True,True,True,False
+pedact,persons,Walking on roadway against traffic,23,20,21,2,0.9130434782608695,True,True,True,False
+pedcond,persons,Ability Impaired - Alcohol Over .08,12,12,12,0,1.0,True,True,True,False
+pedcond,persons,Ability Impaired - Drugs,10,10,10,0,1.0,True,True,True,False
+pedcond,persons,Fatigue/Fell Asleep,2,2,2,0,1.0,True,True,True,False
+manoeuvre,persons,Disabled,1,1,1,0,1.0,True,True,True,False
+manoeuvre,persons,Merging,10,10,9,1,0.9,True,True,True,False
+manoeuvre,persons,Parked,4,4,3,1,0.75,True,True,True,False
+manoeuvre,persons,Pulling Away from Shoulder or Curb,8,8,6,2,0.75,True,True,True,False
+manoeuvre,persons,Pulling Onto Shoulder or Toward Curb,13,13,11,2,0.8461538461538461,True,True,True,False
+manoeuvre,persons,Reversing,14,14,12,2,0.8571428571428571,True,True,True,False
+pedtype,persons,Driver hits pedestrian in parking lot,3,3,3,0,1.0,True,True,True,False
+pedtype,persons,Driver hits pedestrian walking or running out from between parked vehicles (at midblock),28,28,28,0,1.0,True,True,True,False
+pedtype,persons,Driver turns right into pedestrian crossing without right-of-way (at intersection),19,19,19,0,1.0,True,True,True,False
+pedtype,persons,Unknown,22,20,20,2,0.9090909090909091,True,True,True,False
+cyclistype,persons,"Cyclist falls off bicycle, no contact with motorist",5,5,5,0,1.0,True,True,True,False
+cyclistype,persons,Cyclist hits parked vehicle,8,8,8,0,1.0,True,True,True,False
+cyclistype,persons,Cyclist hits pedestrian,8,8,3,5,0.375,True,True,True,False
+cyclistype,persons,Cyclist loses control and hits object (e.g. pole or TTC track),14,14,14,0,1.0,True,True,True,False
+cyclistype,persons,Cyclist makes U-turn in front of driver,2,2,2,0,1.0,True,True,True,False
+cyclistype,persons,Cyclist rides off sidewalk into road at midblock,6,6,6,0,1.0,True,True,True,False
+cyclistype,persons,Cyclist turns right into path of driver,5,5,5,0,1.0,True,True,True,False
+cyclistype,persons,Driver hits cyclist at PXO (travelling in same direction or cyclist riding across crosswalk),2,2,2,0,1.0,True,True,True,False
+cyclistype,persons,Driver loses control and hits cyclist,4,4,4,0,1.0,True,True,True,False
+cyclistype,persons,Driver makes U-turn in front of cyclist,9,8,8,1,0.8888888888888888,True,True,True,False
+cyclistype,persons,Driver reversing hits cyclist,6,6,6,0,1.0,True,True,True,False
+cyclistype,persons,Driver turns right on red at signalized intersection and hits cyclist,29,29,29,0,1.0,True,True,True,False
+cyclistype,persons,Insufficient information to describe collision,22,22,22,0,1.0,True,True,True,False
+cyclistype,persons,Missing,10,10,9,1,0.9,True,True,True,False
+cycact,persons,Following too Close,4,4,4,0,1.0,True,True,True,False
+cycact,persons,Improper Lane Change,21,21,21,0,1.0,True,True,True,False
+cycact,persons,Improper Passing,19,19,19,0,1.0,True,True,True,False
+cycact,persons,Improper Turn,24,24,24,0,1.0,True,True,True,False
+cycact,persons,Missing,23,23,22,1,0.9565217391304348,True,True,True,False
+cycact,persons,Speed too Fast For Condition,8,8,7,1,0.875,True,True,True,False
+cycact,persons,Wrong Way on One Way Road,5,5,5,0,1.0,True,True,True,False
+cyccond,persons,Ability Impaired - Alcohol,4,4,4,0,1.0,True,True,True,False
+cyccond,persons,Ability Impaired - Alcohol Over .08,1,1,1,0,1.0,True,True,True,False
+cyccond,persons,Ability Impaired - Drugs,2,2,2,0,1.0,True,True,True,False
+cyccond,persons,Fatigue/Fell Asleep,2,2,2,0,1.0,True,True,True,False
+cyccond,persons,Had Been Drinking,29,29,28,1,0.9655172413793104,True,True,True,False
+cyccond,persons,Medical or Physical Disability,3,3,3,0,1.0,True,True,True,False
+cyccond,persons,Missing,24,24,23,1,0.9583333333333334,True,True,True,False
+cyccond,persons,Other Condition,10,9,10,0,1.0,True,True,True,False
+wardname,persons,Missing,44,29,30,14,0.6818181818181818,False,True,True,False
+division,persons,Missing,24,19,19,5,0.7916666666666666,True,True,True,False
+neighbourhood,persons,Alderwood,59,28,34,25,0.576271186440678,False,True,True,False
+neighbourhood,persons,Avondale,15,14,14,1,0.9333333333333333,True,True,True,False
+neighbourhood,persons,Bay-Cloverhill,35,29,30,5,0.8571428571428571,False,True,True,False
+neighbourhood,persons,Bayview Woods-Steeles,28,20,22,6,0.7857142857142857,True,True,True,False
+neighbourhood,persons,Beechborough-Greenbrook,35,23,24,11,0.6857142857142857,False,True,True,False
+neighbourhood,persons,Blake-Jones,22,19,20,2,0.9090909090909091,True,True,True,False
+neighbourhood,persons,Briar Hill-Belgravia,31,25,25,6,0.8064516129032258,False,True,True,False
+neighbourhood,persons,Bridle Path-Sunnybrook-York Mills,29,19,20,9,0.6896551724137931,True,True,True,False
+neighbourhood,persons,Church-Wellesley,31,23,27,4,0.8709677419354839,False,True,True,False
+neighbourhood,persons,Danforth,12,9,10,2,0.8333333333333334,True,True,True,False
+neighbourhood,persons,Danforth East York,30,22,22,8,0.7333333333333333,False,True,True,False
+neighbourhood,persons,East Willowdale,41,24,26,15,0.6341463414634146,False,True,True,False
+neighbourhood,persons,Elms-Old Rexdale,19,10,12,7,0.631578947368421,True,True,True,False
+neighbourhood,persons,Englemount-Lawrence,33,22,23,10,0.696969696969697,False,True,True,False
+neighbourhood,persons,Etobicoke West Mall,30,18,20,10,0.6666666666666666,False,True,True,False
+neighbourhood,persons,Fenside-Parkwoods,15,14,14,1,0.9333333333333333,True,True,True,False
+neighbourhood,persons,Forest Hill North,29,21,21,8,0.7241379310344828,True,True,True,False
+neighbourhood,persons,Forest Hill South,29,21,22,7,0.7586206896551724,True,True,True,False
+neighbourhood,persons,Guildwood,17,12,12,5,0.7058823529411765,True,True,True,False
+neighbourhood,persons,Henry Farm,35,26,26,9,0.7428571428571429,False,True,True,False
+neighbourhood,persons,High Park North,21,21,21,0,1.0,True,True,True,False
+neighbourhood,persons,Highland Creek,20,14,14,6,0.7,True,True,True,False
+neighbourhood,persons,Hillcrest Village,43,26,27,16,0.627906976744186,False,True,True,False
+neighbourhood,persons,Humber Bay Shores,39,22,25,14,0.6410256410256411,False,True,True,False
+neighbourhood,persons,Humber Heights-Westmount,39,24,27,12,0.6923076923076923,False,True,True,False
+neighbourhood,persons,Humewood-Cedarvale,31,17,19,12,0.6129032258064516,False,True,True,False
+neighbourhood,persons,Ionview,18,14,14,4,0.7777777777777778,True,True,True,False
+neighbourhood,persons,Kingsway South,23,17,20,3,0.8695652173913043,True,True,True,False
+neighbourhood,persons,Lambton Baby Point,8,5,5,3,0.625,True,True,True,False
+neighbourhood,persons,Lawrence Park North,13,10,10,3,0.7692307692307693,True,True,True,False
+neighbourhood,persons,Lawrence Park South,34,26,26,8,0.7647058823529411,False,True,True,False
+neighbourhood,persons,Long Branch,24,20,20,4,0.8333333333333334,True,True,True,False
+neighbourhood,persons,Maple Leaf,8,6,7,1,0.875,True,True,True,False
+neighbourhood,persons,Markland Wood,24,18,21,3,0.875,True,True,True,False
+neighbourhood,persons,Morningside,36,25,26,10,0.7222222222222222,False,True,True,False
+neighbourhood,persons,Mount Dennis,37,27,28,9,0.7567567567567568,False,True,True,False
+neighbourhood,persons,North St.James Town,13,11,11,2,0.8461538461538461,True,True,True,False
+neighbourhood,persons,North Toronto,11,10,11,0,1.0,True,True,True,False
+neighbourhood,persons,O'Connor-Parkview,31,22,24,7,0.7741935483870968,False,True,True,False
+neighbourhood,persons,Oakridge,45,24,27,18,0.6,False,True,True,False
+neighbourhood,persons,Parkwoods-O'Connor Hills,16,14,14,2,0.875,True,True,True,False
+neighbourhood,persons,Playter Estates-Danforth,10,9,9,1,0.9,True,True,True,False
+neighbourhood,persons,Pleasant View,23,12,12,11,0.5217391304347826,True,True,True,False
+neighbourhood,persons,Princess-Rosethorn,29,20,21,8,0.7241379310344828,True,True,True,False
+neighbourhood,persons,Regent Park,32,26,27,5,0.84375,False,True,True,False
+neighbourhood,persons,Rexdale-Kipling,51,27,33,18,0.6470588235294118,False,True,True,False
+neighbourhood,persons,Runnymede-Bloor West Village,25,21,24,1,0.96,True,True,True,False
+neighbourhood,persons,Rustic,16,12,12,4,0.75,True,True,True,False
+neighbourhood,persons,Scarborough Village,49,26,28,21,0.5714285714285714,False,True,True,False
+neighbourhood,persons,South Eglinton-Davisville,37,29,30,7,0.8108108108108109,False,True,True,False
+neighbourhood,persons,St.Andrew-Windfields,47,28,30,17,0.6382978723404256,False,True,True,False
+neighbourhood,persons,Taylor-Massey,16,14,16,0,1.0,True,True,True,False
+neighbourhood,persons,Thorncliffe Park,30,24,24,6,0.8,False,True,True,False
+neighbourhood,persons,Westminster-Branson,36,18,19,17,0.5277777777777778,False,True,True,False
+neighbourhood,persons,Willowdale West,33,24,25,8,0.7575757575757576,False,True,True,False
+neighbourhood,persons,Woodbine-Lumsden,20,15,15,5,0.75,True,True,True,False
+neighbourhood,persons,Yonge-Doris,44,25,29,15,0.6590909090909091,False,True,True,False
+neighbourhood,persons,Yonge-Eglinton,34,26,27,7,0.7941176470588235,False,True,True,False
+neighbourhood,persons,Yonge-St.Clair,29,20,21,8,0.7241379310344828,True,True,True,False

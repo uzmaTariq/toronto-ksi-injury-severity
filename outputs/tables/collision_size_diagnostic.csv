@@ -1,0 +1,4 @@
+population,unit,diagnostic_predictor,auc,interpretation
+A — Known injury,persons,Negative persons per collision,0.8805825703575688,Diagnostic of population construction; not a primary model recommendation
+B — Multi-person only,persons,Negative persons per collision,0.6289138588699817,Diagnostic of population construction; not a primary model recommendation
+C — Blank as non-severe,persons,Negative persons per collision,0.6446641778020141,Diagnostic of population construction; not a primary model recommendation

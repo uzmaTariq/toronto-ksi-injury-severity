@@ -1,0 +1,5 @@
+check,unit,count,percentage,status
+invage equals 99,persons,1,0.00010345541071798055,Review as possible top-code
+latitude outside 43.59–43.86,persons,1,0.00010345541071798055,Review
+longitude outside −79.64 to −79.12,persons,0,0.0,Review
+hour equals 0,persons,338,0.03496792882267743,Descriptive check

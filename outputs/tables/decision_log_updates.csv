@@ -1,0 +1,14 @@
+decision_id,decision,status,reason,deadline
+D-003,Existing population-related decision,Under review,Final modelling population has not been selected.,2026-11-05
+D-004,Existing target-definition decision,Under review,Meaning of blank injury values remains unresolved.,2026-11-05
+D-006,Existing baseline-related decision,Under review,Baseline metrics depend on the selected population.,2026-11-05
+D-021,Existing downstream modelling decision,Under review,Downstream configuration cannot be frozen before population review.,2026-11-05
+P3-001,Interpretation of blank injury,Open,Requires authoritative documentation or guidance.,2026-11-05
+P3-002,Final modelling population,Open,Population A and Population C remain under review; Population B is diagnostic.,2026-11-05
+P3-003,Default population rule if clarification is unavailable,"Proposed, not finalized","Use known-injury only as a clearly caveated primary analysis if defensible, with blank-as-non-severe as co-equal sensitivity.",2026-11-05
+P3-004,Revised target prevalence,Pending population decision,Prevalence differs substantially across the three populations.,After P3-002
+P3-005,Revised baseline metrics,Pending population decision,Majority accuracy and PR-AUC baseline are population-specific.,After P3-002
+P3-006,Revised P_min,Pending population decision,P_min must be recalculated after the modelling population is selected.,After P3-002
+P3-007,Revised FDR test family,Provisionally frozen for Population A,Current valid family contains 23 tests; regenerate and re-freeze if the primary population changes.,After P3-002
+P3-008,Prior-study comparability,Not like-for-like,Earlier study included its None injury category and excluded passengers.,Recorded
+P3-009,Operating threshold and model-freeze configuration,Not frozen,These are Phase 4 decisions gated by the population review.,After P3-002

@@ -1,0 +1,33 @@
+predictor,type,applicable_analysis_population,test_type,adjusted_specification,inferential_test_status,fdr_inclusion,exclusion_reason
+accloc,Categorical,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+traffictl,Categorical,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+impactype,Categorical,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+visible,Categorical,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+light,Categorical,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+rdsfcond,Categorical,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+road_class,Categorical,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+longitude,Numerical,Descriptive analysis only,Not tested,Not applicable,Not tested,False,Continuous spatial coordinate; descriptive maps only
+latitude,Numerical,Descriptive analysis only,Not tested,Not applicable,Not tested,False,Continuous spatial coordinate; descriptive maps only
+vehtype,Categorical,Records where predictor is applicable; exclude structural Not Applicable,Logistic GEE predictor-level test,Predictor alone and predictor + road_user,Pre-specified test,True,
+initdir,Categorical,Records where predictor is applicable; exclude structural Not Applicable,Logistic GEE predictor-level test,Predictor alone and predictor + road_user,Pre-specified test,True,
+invage,Numerical,Records with analyzable age,Logistic GEE predictor-level test; single-variable AUC diagnostic permitted,Predictor alone and predictor + road_user,Pre-specified test,True,
+pedact,Categorical,Pedestrians only,Logistic GEE predictor-level test,Unadjusted within pedestrian stratum,Pre-specified test,True,
+pedcond,Categorical,Pedestrians only,Logistic GEE predictor-level test,Unadjusted within pedestrian stratum,Pre-specified test,True,
+manoeuvre,Categorical,Records where predictor is applicable; exclude structural Not Applicable,Logistic GEE predictor-level test,Predictor alone and predictor + road_user,Pre-specified test,True,
+pedtype,Categorical,Pedestrians only,Logistic GEE predictor-level test,Unadjusted within pedestrian stratum,Pre-specified test,True,
+cyclistype,Categorical,Descriptive analysis only,Not tested,Not applicable,Not tested,False,Cyclist-specific predictor; cyclist stratum does not support stable inference
+cycact,Categorical,Descriptive analysis only,Not tested,Not applicable,Not tested,False,Cyclist-specific predictor; cyclist stratum does not support stable inference
+cyccond,Categorical,Descriptive analysis only,Not tested,Not applicable,Not tested,False,Cyclist-specific predictor; cyclist stratum does not support stable inference
+road_user,Categorical,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone; do not adjust for itself,Pre-specified test,True,
+wardname,Categorical,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+division,Categorical,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+neighbourhood,Categorical,Descriptive analysis only,Not tested,Not applicable,Not tested,False,High-cardinality spatial variable; collision-level descriptive analysis only
+cyclist,Boolean,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+motorcyclist,Boolean,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+older_adult,Boolean,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+pedestrian,Boolean,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+school_child,Boolean,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+heavy_truck,Boolean,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+month,Numerical,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+day_of_week,Numerical,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,
+hour,Numerical,Full known-injury development population,Logistic GEE predictor-level test,Predictor alone and predictor + road_user where appropriate,Pre-specified test,True,

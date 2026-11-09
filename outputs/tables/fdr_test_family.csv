@@ -1,0 +1,27 @@
+predictor,selected_specification,p_value,test_status,exclusion_reason,p_value_adjusted,reject_fdr,fdr_q
+accloc,Adjusted for road_user,2.6842176493089422e-05,Tested,,4.973443483101754e-05,True,0.05
+traffictl,Adjusted for road_user,1.4176204142911611e-07,Tested,,3.4022889942987864e-07,True,0.05
+impactype,Adjusted for road_user,1.7664877827105967e-244,Tested,,1.059892669626358e-243,True,0.05
+visible,Adjusted for road_user,0.021856195450781053,Tested,,0.029141593934374738,True,0.05
+light,Adjusted for road_user,0.0,Tested,,0.0,True,0.05
+rdsfcond,Adjusted for road_user,0.034479243204946046,Tested,,0.041375091845935255,True,0.05
+road_class,Adjusted for road_user,5.643336800616892e-07,Tested,,1.2312734837709584e-06,True,0.05
+initdir,Adjusted for road_user,0.0024464506534844317,Tested,,0.003914321045575091,True,0.05
+invage,Adjusted for road_user,1.175084279926529e-17,Tested,,3.525252839779587e-17,True,0.05
+pedact,Unadjusted,2.6939485533467832e-05,Tested,,4.973443483101754e-05,True,0.05
+pedcond,Unadjusted,0.0,Tested,,0.0,True,0.05
+manoeuvre,Unadjusted,1.0479679961449602e-27,Tested,,5.030246381495809e-27,True,0.05
+road_user,Unadjusted,8.793726547170925e-245,Tested,,7.03498123773674e-244,True,0.05
+wardname,Adjusted for road_user,0.1183386094294323,Tested,,0.12909666483210797,False,0.05
+division,Adjusted for road_user,0.0011800956002317982,Tested,,0.002023021028968797,True,0.05
+cyclist,Adjusted for road_user,0.02952475543270054,Tested,,0.03729442791499016,True,0.05
+motorcyclist,Adjusted for road_user,3.0438608005836424e-10,Tested,,8.116962134889713e-10,True,0.05
+older_adult,Adjusted for road_user,0.016921507898738378,Tested,,0.023889187621748298,True,0.05
+pedestrian,Adjusted for road_user,2.5381344757327245e-20,Tested,,8.702175345369341e-20,True,0.05
+school_child,Adjusted for road_user,6.536124881242424e-27,Tested,,2.6144499524969695e-26,True,0.05
+heavy_truck,Adjusted for road_user,0.0029468560453511454,Tested,,0.004420284068026719,True,0.05
+month,Adjusted for road_user,0.06164797786020653,Tested,,0.07045483184023603,False,0.05
+day_of_week,Adjusted for road_user,0.1285350415568872,Tested,,0.13412352162457794,False,0.05
+hour,Adjusted for road_user,0.19206336057781084,Tested,,0.19206336057781084,False,0.05
+vehtype,,,Not tested,"Not tested after GEE estimability review (Unadjusted, Adjusted for road_user): GEE did not converge",,False,0.05
+pedtype,,,Not tested,Not tested after GEE estimability review (Unadjusted): GEE did not converge,,False,0.05

@@ -1,0 +1,6 @@
+variable,unit,collisions_with_multiple_values,maximum_values_within_collision
+latitude,collisions,0,1
+longitude,collisions,0,1
+neighbourhood,collisions,0,1
+wardname,collisions,0,1
+division,collisions,0,1

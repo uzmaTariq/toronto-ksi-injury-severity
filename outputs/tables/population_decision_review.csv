@@ -1,0 +1,4 @@
+population,current_role,rows,collisions,severe_percentage,main_strength,main_concern,final_status
+A — Known injury,Caveated candidate primary population,9666,6575,73.59,Recorded injury outcomes have a defined meaning,Strong selection artifact caused by structurally severe single-person collision records,Under review
+B — Multi-person only,Diagnostic population,4842,1751,47.27,Removes structurally severe single-person collision records,Excludes most collisions and changes the research population,Diagnostic only
+C — Blank as non-severe,Co-equal sensitivity population,16159,6575,44.02,Retains all development-period person records and collisions,Assumes blank injury means non-severe without authoritative confirmation,Under review
