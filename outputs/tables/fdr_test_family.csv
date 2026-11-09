@@ -1,27 +1,27 @@
 predictor,selected_specification,p_value,test_status,exclusion_reason,p_value_adjusted,reject_fdr,fdr_q
-accloc,Adjusted for road_user,2.6842176493088947e-05,Tested,,5.1634013939081735e-05,True,0.05
-traffictl,Adjusted for road_user,1.4176204142911453e-07,Tested,,3.6228077254107044e-07,True,0.05
-impactype,Adjusted for road_user,1.7664877826987274e-244,Tested,,1.0157304750517683e-243,True,0.05
-visible,Adjusted for road_user,0.02185619545078159,Tested,,0.029570146786351566,True,0.05
+accloc,Adjusted for road_user,2.6842176493088947e-05,Tested,,4.9734434830954984e-05,True,0.05
+traffictl,Adjusted for road_user,1.4176204142911453e-07,Tested,,3.4022889942987483e-07,True,0.05
+impactype,Adjusted for road_user,1.7664877826987274e-244,Tested,,1.0598926696192365e-243,True,0.05
+visible,Adjusted for road_user,0.02185619545078159,Tested,,0.029141593934375456,True,0.05
 light,Adjusted for road_user,0.0,Tested,,0.0,True,0.05
-rdsfcond,Adjusted for road_user,0.034479243204946164,Tested,,0.04173803124809272,True,0.05
-road_class,Adjusted for road_user,5.643336800612256e-07,Tested,,1.2979674641408188e-06,True,0.05
-initdir,Adjusted for road_user,0.002446450653484416,Tested,,0.004019168930724398,True,0.05
-invage,Adjusted for road_user,1.1750842799261765e-17,Tested,,3.860991205471723e-17,True,0.05
-pedact,Unadjusted,2.6939485533433948e-05,Tested,,5.1634013939081735e-05,True,0.05
+rdsfcond,Adjusted for road_user,0.034479243204946164,Tested,,0.041375091845935394,True,0.05
+road_class,Adjusted for road_user,5.643336800612256e-07,Tested,,1.2312734837699468e-06,True,0.05
+initdir,Adjusted for road_user,0.002446450653484416,Tested,,0.0039143210455750655,True,0.05
+invage,Adjusted for road_user,1.1750842799261765e-17,Tested,,3.52525283977853e-17,True,0.05
+pedact,Unadjusted,2.6939485533433948e-05,Tested,,4.9734434830954984e-05,True,0.05
 pedcond,Unadjusted,0.0,Tested,,0.0,True,0.05
-road_user,Unadjusted,8.793726547657653e-245,Tested,,6.741857019870867e-244,True,0.05
-wardname,Adjusted for road_user,0.1183386094294308,Tested,,0.12960895318461468,False,0.05
-division,Adjusted for road_user,0.001180095600231911,Tested,,0.0020878614465641506,True,0.05
-cyclist,Adjusted for road_user,0.029524755432699095,Tested,,0.03772607638622662,True,0.05
-motorcyclist,Adjusted for road_user,3.0438608005835845e-10,Tested,,8.751099801677806e-10,True,0.05
-older_adult,Adjusted for road_user,0.016921507898738242,Tested,,0.024324667604436224,True,0.05
-pedestrian,Adjusted for road_user,2.538134475726707e-20,Tested,,9.72951549028571e-20,True,0.05
-school_child,Adjusted for road_user,6.536124881244692e-27,Tested,,3.0066174453725584e-26,True,0.05
-heavy_truck,Adjusted for road_user,0.002946856045351248,Tested,,0.0045185126028719136,True,0.05
-month,Adjusted for road_user,0.06164797786020543,Tested,,0.07089517453923624,False,0.05
-day_of_week,Adjusted for road_user,0.12853504155688875,Tested,,0.13437754344583824,False,0.05
+manoeuvre,Unadjusted,1.0479679961451946e-27,Tested,,5.030246381496934e-27,True,0.05
+road_user,Unadjusted,8.793726547657653e-245,Tested,,7.034981238126122e-244,True,0.05
+wardname,Adjusted for road_user,0.1183386094294308,Tested,,0.12909666483210633,False,0.05
+division,Adjusted for road_user,0.001180095600231911,Tested,,0.0020230210289689902,True,0.05
+cyclist,Adjusted for road_user,0.029524755432699095,Tested,,0.03729442791498833,True,0.05
+motorcyclist,Adjusted for road_user,3.0438608005835845e-10,Tested,,8.116962134889559e-10,True,0.05
+older_adult,Adjusted for road_user,0.016921507898738242,Tested,,0.023889187621748107,True,0.05
+pedestrian,Adjusted for road_user,2.538134475726707e-20,Tested,,8.702175345348709e-20,True,0.05
+school_child,Adjusted for road_user,6.536124881244692e-27,Tested,,2.614449952497877e-26,True,0.05
+heavy_truck,Adjusted for road_user,0.002946856045351248,Tested,,0.004420284068026872,True,0.05
+month,Adjusted for road_user,0.06164797786020543,Tested,,0.07045483184023478,False,0.05
+day_of_week,Adjusted for road_user,0.12853504155688875,Tested,,0.13412352162457955,False,0.05
 hour,Adjusted for road_user,0.19206336057781084,Tested,,0.19206336057781084,False,0.05
-vehtype,,,Not tested,Not tested: unadjusted and road-user-adjusted GEE models did not converge.,,False,0.05
-manoeuvre,,,Not tested,Not tested: the pre-specified road-user-adjusted GEE model did not converge.,,False,0.05
-pedtype,,,Not tested,Not tested: the pedestrian-only GEE model did not converge.,,False,0.05
+vehtype,,,Not tested,"Not tested after GEE estimability review (Unadjusted, Adjusted for road_user): GEE did not converge",,False,0.05
+pedtype,,,Not tested,Not tested after GEE estimability review (Unadjusted): GEE did not converge,,False,0.05
