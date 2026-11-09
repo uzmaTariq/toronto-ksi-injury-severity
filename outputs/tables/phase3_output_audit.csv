@@ -1,21 +1,21 @@
 output_type,output_name,status,path
-Required table,population_comparison.csv,Present,outputs/tables/population_comparison.csv
-Required table,target_by_group.csv,Present,outputs/tables/target_by_group.csv
-Required table,data_quality.csv,Present,outputs/tables/data_quality.csv
-Required table,sparse_levels.csv,Present,outputs/tables/sparse_levels.csv
-Required table,applicability_map.csv,Present,outputs/tables/applicability_map.csv
-Required table,effect_sizes.csv,Present,outputs/tables/effect_sizes.csv
-Required table,stratified_effects.csv,Present,outputs/tables/stratified_effects.csv
-Required table,fdr_test_family.csv,Present,outputs/tables/fdr_test_family.csv
-Required table,predictor_association.csv,Present,outputs/tables/predictor_association.csv
-Required table,modelling_handoff.csv,Present,outputs/tables/modelling_handoff.csv
-Required figure group,population_comparison,Present,outputs/figures/target_by_road_user_population.png
-Required figure group,single_vs_multi_person,Present,outputs/figures/single_vs_multi_person.png
-Required figure group,collision_size_diagnostic,Present,outputs/figures/collision_size_diagnostic.png
-Required figure group,target_by_road_user,Present,outputs/figures/target_by_road_user_population.png
-Required figure group,missingness,Present,outputs/figures/missingness_known_injury.png
-Required figure group,predictor_association,Present,outputs/figures/predictor_association_heatmap.png
-Required figure group,spatial_map,Present,outputs/figures/ksi_collision_concentration.png
-"Code, test, or documentation",stats.py,Present,src/stats.py
-"Code, test, or documentation",test_stats.py,Present,tests/test_stats.py
-"Code, test, or documentation",eda_findings.md,Present,docs/eda_findings.md
+Required table,population_comparison.csv,Present,outputs\tables\population_comparison.csv
+Required table,target_by_group.csv,Present,outputs\tables\target_by_group.csv
+Required table,data_quality.csv,Present,outputs\tables\data_quality.csv
+Required table,sparse_levels.csv,Present,outputs\tables\sparse_levels.csv
+Required table,applicability_map.csv,Present,outputs\tables\applicability_map.csv
+Required table,effect_sizes.csv,Present,outputs\tables\effect_sizes.csv
+Required table,stratified_effects.csv,Present,outputs\tables\stratified_effects.csv
+Required table,fdr_test_family.csv,Present,outputs\tables\fdr_test_family.csv
+Required table,predictor_association.csv,Present,outputs\tables\predictor_association.csv
+Required table,modelling_handoff.csv,Present,outputs\tables\modelling_handoff.csv
+Required figure group,population_comparison,Present,outputs\figures\target_by_road_user_population.png
+Required figure group,single_vs_multi_person,Present,outputs\figures\single_vs_multi_person.png
+Required figure group,collision_size_diagnostic,Present,outputs\figures\collision_size_diagnostic.png
+Required figure group,target_by_road_user,Present,outputs\figures\target_by_road_user_population.png
+Required figure group,missingness,Present,outputs\figures\missingness_known_injury.png
+Required figure group,predictor_association,Present,outputs\figures\predictor_association_heatmap.png
+Required figure group,spatial_map,Present,outputs\figures\ksi_collision_concentration.png
+"Code, test, or documentation",stats.py,Present,src\stats.py
+"Code, test, or documentation",test_stats.py,Present,tests\test_stats.py
+"Code, test, or documentation",eda_findings.md,Present,docs\eda_findings.md
