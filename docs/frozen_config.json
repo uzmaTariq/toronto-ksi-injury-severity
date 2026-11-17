@@ -1,0 +1,128 @@
+{
+  "population": "Population A — known injury",
+  "population_status": "provisional",
+  "development_years": [
+    2006,
+    2022
+  ],
+  "development_file": "data/processed/development_primary.csv",
+  "development_rows": 9666,
+  "development_collisions": 6575,
+  "development_severe_prevalence": 0.7358783364369956,
+  "seed": 42,
+  "python_version": "3.12.10",
+  "target": "severe",
+  "positive_class": 1,
+  "predictor_count": 32,
+  "predictors": [
+    "accloc",
+    "traffictl",
+    "impactype",
+    "visible",
+    "light",
+    "rdsfcond",
+    "road_class",
+    "longitude",
+    "latitude",
+    "vehtype",
+    "initdir",
+    "invage",
+    "pedact",
+    "pedcond",
+    "manoeuvre",
+    "pedtype",
+    "cyclistype",
+    "cycact",
+    "cyccond",
+    "road_user",
+    "wardname",
+    "division",
+    "neighbourhood",
+    "cyclist",
+    "motorcyclist",
+    "older_adult",
+    "pedestrian",
+    "school_child",
+    "heavy_truck",
+    "month",
+    "day_of_week",
+    "hour"
+  ],
+  "preprocessing": "src.features.build_primary_preprocessing_pipeline",
+  "model_name": "Gradient Boosting",
+  "model_class": "GradientBoostingClassifier",
+  "model_params": {
+    "ccp_alpha": 0.0,
+    "criterion": "deprecated",
+    "init": null,
+    "learning_rate": 0.1,
+    "loss": "log_loss",
+    "max_depth": 3,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 100,
+    "n_iter_no_change": null,
+    "random_state": 42,
+    "subsample": 1.0,
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "model_selection_metric": "Average Precision (AP)",
+  "model_selection_rule": "Highest equally weighted mean fold AP",
+  "validation_folds": [
+    {
+      "training_years": [
+        2006,
+        2013
+      ],
+      "validation_years": [
+        2014,
+        2016
+      ]
+    },
+    {
+      "training_years": [
+        2006,
+        2016
+      ],
+      "validation_years": [
+        2017,
+        2019
+      ]
+    },
+    {
+      "training_years": [
+        2006,
+        2019
+      ],
+      "validation_years": [
+        2020,
+        2022
+      ]
+    }
+  ],
+  "precision_floor": 0.8,
+  "threshold": 0.44074124135680826,
+  "threshold_rule": "Predict severe when probability >= threshold",
+  "threshold_selection_rule": "Maximize recall subject to the precision floor. Break ties by higher precision, then higher threshold.",
+  "development_selection_results": {
+    "mean_fold_ap": 0.9452622689430538,
+    "pooled_oof_records": 4471,
+    "oof_prevalence": 0.7468127935584881,
+    "oof_predicted_positive_rate": 0.8861552225452919,
+    "pooled_oof_precision": 0.8003533568904594,
+    "pooled_oof_recall": 0.949685534591195
+  },
+  "package_versions": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  }
+}

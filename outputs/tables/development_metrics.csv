@@ -1,0 +1,17 @@
+Metric,Selected GB threshold,Predict everyone severe
+Average precision (AP),0.9454387783430046,0.7468127935584881
+AP reference (severe prevalence),0.7468127935584881,0.7468127935584881
+ROC-AUC,0.8555227755924469,0.5
+Brier score,0.12879628521899553,0.253187206441512
+Severe-class precision,0.8003533568904594,0.7468127935584881
+Severe-class recall,0.949685534591195,1.0
+Severe-class F1,0.8686481303930969,0.8550576184379002
+Specificity / non-severe recall,0.30123674911660775,0.0
+Non-severe precision,0.6699410609037328,0.0
+Predicted-positive rate,0.8861552225452919,1.0
+Balanced accuracy,0.6254611418539013,0.5
+Accuracy,0.7855065980764929,0.7468127935584881
+True negatives,341.0,0.0
+False positives,791.0,1132.0
+False negatives,168.0,0.0
+True positives,3171.0,3339.0
