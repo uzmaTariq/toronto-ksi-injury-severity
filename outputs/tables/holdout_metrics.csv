@@ -1,0 +1,11 @@
+Metric,Value
+Average precision (AP),0.9568146448439254
+AP reference (severe prevalence),0.800513698630137
+ROC-AUC,0.860636661999954
+Brier score,0.11134569068106343
+Severe-class precision,0.8458646616541353
+Severe-class recall,0.9625668449197861
+Severe-class F1,0.9004502251125562
+Specificity,0.296137339055794
+Balanced accuracy,0.62935209198779
+Accuracy,0.8296232876712328
