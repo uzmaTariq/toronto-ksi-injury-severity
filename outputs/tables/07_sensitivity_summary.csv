@@ -1,0 +1,7 @@
+Check,Finding
+Threshold variation — Development OOF,"Across tested cutoffs, recall ranged 86.94%–98.56%. Frozen-cutoff precision was 80.04%."
+Road-user variation — Development OOF,Observed recall ranged 75.00%–100.00%. Interpret with subgroup prevalence and class counts.
+Threshold variation — Holdout,"Across tested cutoffs, recall ranged 91.23%–99.36%. Frozen-cutoff precision was 84.59%."
+Road-user variation — Holdout,Observed recall ranged 68.35%–100.00%. Interpret with subgroup prevalence and class counts.
+Time-period variation,Observed precision ranged 78.65%–84.59%; recall ranged 94.42%–96.59%.
+Alternative injury population,Unassessed here. Confirm the separate population-sensitivity scope.
