@@ -1,5 +1,5 @@
-pandas
-numpy
+pandas==3.0.6
+numpy==2.5.4
 scikit-learn
 matplotlib
 seaborn
@@ -10,5 +10,6 @@ nbstripout
 scipy
 statsmodels
 pytest
-plotly
+plotly==7.2.0
 folium
+streamlit==1.63.0
