@@ -160,6 +160,15 @@ with tab_trends:
         "Observed vs Composition-Standardized Prevalence"
     )
 
+    st.info(
+        """
+        **Composition standardization** estimates what severe-injury prevalence would look like
+        if the mix of road-user groups had remained the same over time.
+
+        This helps separate changes in severity from changes in who was involved in KSI collisions.
+        """
+    )
+
     prevalence_group_fig = (
         ROOT / "dashboard/data/yearly_prevalence_by_group.png"
     )
@@ -582,17 +591,18 @@ with tab_findings:
     st.divider()
 
     st.subheader(
-        "Potential Road-Safety Use"
+            "Potential Road-Safety Use"
     )
 
     st.success(
-        "The dashboard can help identify where further investigation may be "
-        "most useful: repeat collision locations, neighbourhoods with high recorded "
-        "KSI counts, vulnerable-road-user patterns, and collision characteristics "
-        "that contribute strongly to severity prediction. These findings are best "
-        "used to prioritize engineering, enforcement, education, or detailed "
-        "exposure-adjusted safety studies rather than to make causal claims."
-    )
+            "The dashboard can support road-safety prioritization by highlighting repeat "
+            "collision locations for site-level review, neighbourhoods with high recorded "
+            "KSI counts for further investigation, vulnerable-road-user patterns for targeted "
+            "safety assessment, and collision characteristics that contribute strongly to "
+            "severity prediction. These findings should guide engineering review, enforcement "
+            "planning, education, or exposure-adjusted safety studies rather than be treated "
+            "as evidence of causal effects."
+        )
 
     st.warning(
         "Important limitation: the available data describe recorded KSI collisions "

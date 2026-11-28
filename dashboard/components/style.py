@@ -8,6 +8,12 @@ def inject_css():
         [data-testid="stAppViewContainer"] {
         background-color: #eef3f8;
         }
+
+        [data-testid="stSidebar"] {
+            min-width: 300px;
+            max-width: 300px;
+        }
+
         .block-container {
             padding-top: 2rem;
             padding-bottom: 2rem;

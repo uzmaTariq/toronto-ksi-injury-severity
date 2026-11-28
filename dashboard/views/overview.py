@@ -52,6 +52,15 @@ with col3:
     kpi("Decision threshold", "0.440741")
     st.caption("Maximizes recall while precision stays ≥ 80%")
 
+st.info(
+    """
+    **Population A:** People involved in Toronto KSI collisions with a known injury outcome.
+
+    This is the primary modelling population. Because the dataset is person-level,
+    a single collision may contribute multiple records when several people are involved.
+    """
+)
+
 st.divider()
 
 st.subheader("Severity Over Time")

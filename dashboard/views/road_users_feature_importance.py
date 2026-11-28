@@ -70,17 +70,33 @@ roc_auc_col = next(
 st.subheader("Road-User Performance")
 
 st.info(
-    "Metrics are from development validation at the selected threshold "
-    "(0.440741). For pedestrians, cyclists, and motorcyclists, severe "
+    "Subgroup metrics are based on pooled out-of-fold development validation "
+    "(2014–2022) at the selected threshold of 0.440741. These are not holdout "
+    "subgroup results. For pedestrians, cyclists, and motorcyclists, severe "
     "prevalence is already extremely high and recall is approximately 100%. "
     "As a result, precision is close to the prevalence baseline, so these high "
     "values should not be interpreted as strong within-group model skill. "
     "Drivers and passengers provide more informative subgroup discrimination."
 )
 
+sample_sizes = {
+    "driver": 1377,
+    "passenger": 817,
+    "pedestrian": 1461,
+    "cyclist": 373,
+    "motorcyclist": 443,
+}
+
+road_user_metrics["Person records"] = (
+    road_user_metrics[road_user_col]
+    .str.lower()
+    .map(sample_sizes)
+)
+
 display_table = road_user_metrics[
     [
         road_user_col,
+        "Person records",
         prevalence_col,
         precision_col,
         recall_col,
@@ -109,6 +125,7 @@ display_table = display_table.rename(
 st.dataframe(
     display_table.style.format(
         {
+            "Person records": "{:,.0f}",
             "Severe prevalence (%)": "{:.1f}",
             "Precision (%)": "{:.1f}",
             "Recall (%)": "{:.1f}",

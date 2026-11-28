@@ -61,6 +61,16 @@ st.info(
     "(2014–2022, n = 4,471), unless otherwise stated."
 )
 
+st.info(
+    """
+    **Average Precision (AP)** summarizes model performance across all classification
+    thresholds using the precision–recall curve.
+
+    **Precision** is the proportion of predicted severe cases that are actually severe
+    at the selected operating threshold of 0.440741.
+    """
+)
+
 st.divider()
 
 
@@ -189,17 +199,14 @@ st.subheader("Confusion Matrix")
 
 confusion_fig = ROOT / "dashboard/data/confusion_matrix_threshold.png"
 
-col1, col2, col3 = st.columns([2, 6, 2])
-
-with col2:
-    st.image(
-        confusion_fig,
-        caption=(
-            "Confusion matrix at the selected threshold of 0.440741. "
-            "Counts are pooled out-of-fold development validation predictions."
-        ),
-        width="stretch",
-    )
+st.image(
+    confusion_fig,
+    caption=(
+        "Confusion matrix at the selected threshold of 0.440741. "
+        "Counts are pooled out-of-fold development validation predictions."
+    ),
+    width="stretch",
+)
 
 st.caption(
     "At the selected threshold, the model identified 3,171 severe cases correctly "
@@ -231,7 +238,7 @@ metric_map = dict(
     )
 )
 
-col1, col2, col3, col4 = st.columns(4)
+col1, col2, col3, col4, col5 = st.columns(5)
 
 with col1:
     kpi(
@@ -261,6 +268,10 @@ with col4:
     )
     st.caption("Discrimination on unseen years")
 
+with col5:
+    kpi("Holdout Specificity", "29.61%")
+    st.caption("Share of non-severe cases correctly identified")
+
 st.info(
     "The frozen Gradient Boosting model was evaluated on the independent "
     "2023–2025 holdout without re-tuning the model or operating threshold."
@@ -272,19 +283,17 @@ st.subheader("Holdout Confusion Matrix")
 
 holdout_confusion_fig = ROOT / "dashboard/data/holdout_confusion_matrix.png"
 
-col1, col2, col3 = st.columns([2, 6, 2])
 
-with col2:
-    st.image(
-        holdout_confusion_fig,
+st.image(
+    holdout_confusion_fig,
         caption=(
             "Confusion matrix for the frozen Gradient Boosting model on the "
             "independent 2023–2025 holdout period."
         ),
         width="stretch",
-    )
+)
 
-    st.caption(
+st.caption(
     "On the independent 2023–2025 holdout, the model correctly identified "
     "900 severe cases and missed 35 severe cases. It also classified "
     "164 non-severe cases as severe."
