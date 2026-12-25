@@ -4,6 +4,15 @@ Machine learning and statistical analysis of Toronto KSI collision data to exami
 
 This repository contains the code, notebooks, outputs, figures, and Streamlit dashboard for the DAMO 699 capstone project.
 
+## Project Highlights
+
+- Audited 20,771 person-level collision records and identified 46.69% missing injury outcomes.
+- Compared Logistic Regression, Random Forest and Gradient Boosting using forward-chaining temporal validation.
+- Achieved 96.26% recall, 84.59% precision and 0.861 ROC-AUC for severe-injury prediction on an independent temporal holdout dataset.
+- Identified 123 recurring collision locations through geospatial analysis.
+- Developed an interactive Streamlit dashboard presenting model performance, temporal trends and spatial patterns.
+- Implemented reproducible analytical workflows using Python and GitHub.
+
 ## Project Objective
 
 The project investigates:
